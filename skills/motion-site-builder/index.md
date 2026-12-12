@@ -96,6 +96,8 @@ Brief format differs by range: 1-30 are one-column packs (what the clip shows, o
 | 88 | Altitude Jets | Aviation | [reel](https://www.facebook.com/share/r/1ACXS4K8Rh/) |
 | 89 | Montfort Trading | Commodities trading | [reel](https://www.facebook.com/share/r/1EP9eoyAYx/) |
 
+| 90 | Fixing AI Generated Websites | Web design | [reel](https://www.facebook.com/share/r/1DRjT8EDzL/) |
+
 ## Gaps
 
 - **48, The Oriel** is indexed but has no brief PDF and no video. Its reel link is kept so it can be filled later. Every other entry has both files.
