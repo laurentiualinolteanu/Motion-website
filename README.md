@@ -1,1 +1,158 @@
-# Motion-website
+# motion-websites
+
+89 animated-site reels (WhatsApp, 17 Oct - 12 Dec 2026), each turned into a numbered pair of files: a **brief PDF** and the **video** of the reel. The briefs are written so Claude Code can rebuild the motion without watching the video.
+
+## What is in the folder
+
+One numbered pair per entry, same number on both files, so they sort in the same order as the source list:
+
+```
+61. Brief Sable.pdf      61. Video Sable.mp4
+62. Brief ERA Residences.pdf   62. Video ERA Residences.mp4
+...
+```
+
+Read the pair as: **brief first, video next**. The brief is the text; the video is the motion reference (timing, easing, what actually moves).
+
+## How to use it from Claude Code
+
+```bash
+git clone https://github.com/laurentiualinolteanu/Fast-Visual-Difference.git
+cd Fast-Visual-Difference/motion-websites
+ls "61."*                      # the pair for entry 61
+```
+
+Then ask for what you want with the number and the brand, for example:
+
+> Read `61. Brief Sable.pdf`. Build the scroll animation it describes as a Next.js + GSAP page. Use `61. Video Sable.mp4` only to check timing and easing.
+
+Page 1 of every brief has a paste-ready prompt (in English) describing the animation, section by section, with the scroll beats and the on-screen copy. Paste it as-is into Claude Code, or adapt it. When a value is uncertain (illegible on-screen text, a creator's claim), the brief says so instead of guessing.
+
+To work on several at once, point Claude Code at the whole folder:
+
+> Go through `motion-websites/`. For each `NN. Brief *.pdf`, list the animation idea in one line, and group the ones that fit a hero-section build.
+
+## What each brief contains
+
+- **Page 1** - what the clip shows (duration, setting, device, what moves), the on-screen text in order, the spoken text if there is any, and a shaded **"Brief for Claude (paste as-is)"** box in English.
+- **Pages 2+** - one frame per page, each stamped with its timestamp (`t = 0:03`) and a caption of what is on screen at that moment. The frame count follows the reel length: short reels get 7 pages, long ones up to 27.
+
+## Index
+
+| # | Brand / concept | Files | Source |
+|---|---|---|---|
+| 1 | AURÉLLE (skincare) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1L3wNm8LRE/) |
+| 2 | Rosé Atelier (beauty) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1DVgeHXPts/) |
+| 3 | VELORA PARFUM | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1MH86rEK7v/) |
+| 4 | Floare → seră → sticlă (scroll) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1Us3eR6UoP/) |
+| 5 | VESPER (parfum) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/19866eVV3g/) |
+| 6 | HARD AGATE (parfum) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1CCnWFG3Y1/) |
+| 7 | ETERA (parfum) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1ZTdGUN9Jn/) |
+| 8 | Ascenta (skincare cu bujor) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1DvySVkyJi/) |
+| 9 | Aera (skincare, Ascenta) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1HEY89Hh6d/) |
+| 10 | HIGO (parfum de smochine) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1CFWy2SH19/) |
+| 11 | LUNEA PARFUM | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1EdBd7643n/) |
+| 12 | MIDNIGHT BREW (cafea) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/19MYR4rYKs/) |
+| 13 | Bakery (cinnamon roll) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1F6q91xwwp/) |
+| 14 | KAZE RAMEN | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/19jCGrJLzv/) |
+| 15 | GRID (waffle dessert) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1JqRaBjEVd/) |
+| 16 | ASCENTA (apă cu pepene) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1JKgqSgndV/) |
+| 17 | al Canevon (vin, Italia) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/18hD5Lh95Y/) |
+| 18 | Organimo (sea moss) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1BX1ec4EYE/) |
+| 19 | SWIRL (cafenea) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1C7w3bUL6p/) |
+| 20 | SLICE RUSH (pizzerie) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/19mFnedxeR/) |
+| 21 | RESTURANTO (template restaurant) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/19nucKe4xQ/) |
+| 22 | KAIRO SUSHI | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1CQQ4udph2/) |
+| 23 | Cafea, origine (wearebrand) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1KVJNJWyNV/) |
+| 24 | More (matcha) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1F75U3oEeS/) |
+| 25 | NOIR (cafea) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1M2gzdJ46g/) |
+| 26 | All Star Burgers | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/18yuDpUTn3/) |
+| 27 | Ciocolată (Abhay) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1QXimxpgd2/) |
+| 28 | NOIR & GOLD (ciocolată) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1A44ggH4zK/) |
+| 29 | Burger site (wearebrand, text în franceză) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/19p8eyeTU4/) |
+| 30 | Glass Berry (tanghulu) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1MXymq9tGE/) |
+| 31 | Cafenea (Landingpageworks) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1JbpXA25PY/) |
+| 32 | Distilerie de whiskey | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1D3qxM1R29/) |
+| 33 | PALMO COCONUT | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1SveT7YtqJ/) |
+| 34 | BAYOU (sandwich) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1GEuu6bNxP/) |
+| 35 | AURÉA (ceai) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1ChizRrB2e/) |
+| 36 | Croissant de Crăciun | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1DVUwxzG8c/) |
+| 37 | Restaurant cu taco construit la scroll | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1A9YC5kL6H/) |
+| 38 | ATELIER ÉLAN (bijuterii) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/18VEpdqL6r/) |
+| 39 | MAISON PEARL (bijuterii) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/19kmh2aK6V/) |
+| 40 | AURUM ATELIER (bijuterii) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1A6Ly24cHG/) |
+| 41 | Opal (bijuterii, Ascenta) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1CfhFzufVs/) |
+| 42 | TEMPUS (ceasuri) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1D25pPP1fp/) |
+| 43 | Gilt Foundry (ceasuri) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1CWaAoLbzx/) |
+| 44 | MERIDIAN (case de lux) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1CBUrL46VC/) |
+| 45 | Imobiliare de lux, Dubai (DX Asad) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1EzWyn8mEs/) |
+| 46 | MERIDIAN (vilă: construcție → interior) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1DaGxUdfmJ/) |
+| 47 | SOLENNE (design-build) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1KJzxncHHc/) |
+| 48 | The Oriel (imobiliare de lux) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1LpAhiT7nk/) |
+| 49 | Reposé Residence (SAION Properties) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1DzW9ZU9Yt/) |
+| 50 | Omnya Lab Homes | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1MBPuBgbcr/) |
+| 51 | NEWGEN INTERIORS | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1Bsb3zduoE/) |
+| 52 | Abhay Villa | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1NXHuJjnaW/) |
+| 53 | Abhay Constructions | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1EAU6KsYHM/) |
+| 54 | NOVA (imobiliare) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1BiS1Zwhka/) |
+| 55 | LUXESTATE | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1A6L2hD5nm/) |
+| 56 | NEWGEN INTERIORS (al doilea reel) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1K3qrdNw1S/) |
+| 57 | Gen W Studio (imobiliare 2027) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1DytQmN6zJ/) |
+| 58 | Casă de lux pe coastă (Abhay) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1MXX4UFLDd/) |
+| 59 | ARDMERE (arhitectură, Rafael Marcos) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1EXzMMn5FY/) |
+| 60 | HALCYON (arhitectură) | _(another agent's range)_ | [reel](https://www.facebook.com/share/r/1KRpwhpmSL/) |
+| 61 | Sable | `61. Brief Sable.pdf` + `61. Video Sable.mp4` | [reel](https://www.facebook.com/share/r/19pmJQYE6h/) |
+| 62 | ERA Residences | `62. Brief ERA Residences.pdf` + `62. Video ERA Residences.mp4` | [reel](https://www.facebook.com/share/r/18ZbTcwFR4/) |
+| 63 | OBSIDIAN Detail Studio | `63. Brief OBSIDIAN Detail Studio.pdf` + `63. Video OBSIDIAN Detail Studio.mp4` | [reel](https://www.facebook.com/share/r/19P8gm27Zj/) |
+| 64 | Abbuilds | `64. Brief Abbuilds.pdf` + `64. Video Abbuilds.mp4` | [reel](https://www.facebook.com/share/r/19zVc1Jt7k/) |
+| 65 | AURUM Dubai | `65. Brief AURUM Dubai.pdf` + `65. Video AURUM Dubai.mp4` | [reel](https://www.facebook.com/share/r/1dChyHxm1s/) |
+| 66 | TERRA ROYALE | `66. Brief TERRA ROYALE.pdf` + `66. Video TERRA ROYALE.mp4` | [reel](https://www.facebook.com/share/r/1KDQdBiKt9/) |
+| 67 | VORTEX MOTORS | `67. Brief VORTEX MOTORS.pdf` + `67. Video VORTEX MOTORS.mp4` | [reel](https://www.facebook.com/share/r/1DuTBMrnYY/) |
+| 68 | PawVie | `68. Brief PawVie.pdf` + `68. Video PawVie.mp4` | [reel](https://www.facebook.com/share/r/1E3exPc6Cm/) |
+| 69 | CICKT | `69. Brief CICKT.pdf` + `69. Video CICKT.mp4` | [reel](https://www.facebook.com/share/r/1MVmb2347c/) |
+| 70 | One Hero Four Businesses | `70. Brief One Hero Four Businesses.pdf` + `70. Video One Hero Four Businesses.mp4` | [reel](https://www.facebook.com/share/r/1CKvsPT95R/) |
+| 71 | United Carriers | `71. Brief United Carriers.pdf` + `71. Video United Carriers.mp4` | [reel](https://www.facebook.com/share/r/1JTiUuso6u/) |
+| 72 | LASTDEPT | `72. Brief LASTDEPT.pdf` + `72. Video LASTDEPT.mp4` | [reel](https://www.facebook.com/share/r/19dgZ1YFnW/) |
+| 73 | ICG GALLERY | `73. Brief ICG GALLERY.pdf` + `73. Video ICG GALLERY.mp4` | [reel](https://www.facebook.com/share/r/1FHKsBuXno/) |
+| 74 | Thornwick Pest Defense | `74. Brief Thornwick Pest Defense.pdf` + `74. Video Thornwick Pest Defense.mp4` | [reel](https://www.facebook.com/share/r/1Ero5Ludb9/) |
+| 75 | The Forgotten Gate | `75. Brief The Forgotten Gate.pdf` + `75. Video The Forgotten Gate.mp4` | [reel](https://www.facebook.com/share/r/1GfCAjQRps/) |
+| 76 | Chesapeake Colors | `76. Brief Chesapeake Colors.pdf` + `76. Video Chesapeake Colors.mp4` | [reel](https://www.facebook.com/share/r/1DmnMNiRkU/) |
+| 77 | VAPOR X | `77. Brief VAPOR X.pdf` + `77. Video VAPOR X.mp4` | [reel](https://www.facebook.com/share/r/1NVsChADZL/) |
+| 78 | APEX CYCLES | `78. Brief APEX CYCLES.pdf` + `78. Video APEX CYCLES.mp4` | [reel](https://www.facebook.com/share/r/1FiUHo6eZw/) |
+| 79 | VELOUR | `79. Brief VELOUR.pdf` + `79. Video VELOUR.mp4` | [reel](https://www.facebook.com/share/r/1HqwyCxVdN/) |
+| 80 | Kestrel | `80. Brief Kestrel.pdf` + `80. Video Kestrel.mp4` | [reel](https://www.facebook.com/share/r/1KJFBDciv3/) |
+| 81 | Empire Fantasy | `81. Brief Empire Fantasy.pdf` + `81. Video Empire Fantasy.mp4` | [reel](https://www.facebook.com/share/r/193htPdfxV/) |
+| 82 | Motto Cycle | `82. Brief Motto Cycle.pdf` + `82. Video Motto Cycle.mp4` | [reel](https://www.facebook.com/share/r/19mMgeGhKd/) |
+| 83 | Visto | `83. Brief Visto.pdf` + `83. Video Visto.mp4` | [reel](https://www.facebook.com/share/r/1DeKt2ELcu/) |
+| 84 | AURELIA | `84. Brief AURELIA.pdf` + `84. Video AURELIA.mp4` | [reel](https://www.facebook.com/share/r/1AMiprxvmw/) |
+| 85 | Red Wing | `85. Brief Red Wing.pdf` + `85. Video Red Wing.mp4` | [reel](https://www.facebook.com/share/r/1F7CMqCfgH/) |
+| 86 | POV You Mastered 3D Websites | `86. Brief POV You Mastered 3D Websites.pdf` + `86. Video POV You Mastered 3D Websites.mp4` | [reel](https://www.facebook.com/share/r/1JwVKMEeDm/) |
+| 87 | Jan Mraz Portfolio | `87. Brief Jan Mraz Portfolio.pdf` + `87. Video Jan Mraz Portfolio.mp4` | [reel](https://www.facebook.com/share/r/1ALuspJCd1/) |
+| 88 | Altitude Jets | `88. Brief Altitude Jets.pdf` + `88. Video Altitude Jets.mp4` | [reel](https://www.facebook.com/share/r/1ACXS4K8Rh/) |
+| 89 | Montfort Trading | `89. Brief Montfort Trading.pdf` + `89. Video Montfort Trading.mp4` | [reel](https://www.facebook.com/share/r/1EP9eoyAYx/) |
+
+Entries **61-89** were built from the reels by one pass; **1-60** are the other two ranges, filled in by the other agents in the same folder.
+
+### Appendix: live pages and related reels (not part of the 89)
+
+These are not numbered entries: they are the real, live pages and the extra reels the source list collects separately.
+
+| # | Link |
+|---|---|
+| 90 | https://www.facebook.com/share/r/1CHucxkuem/ |
+| 91 | https://www.facebook.com/share/r/155ReJqu8wd/ |
+| 92 | https://www.facebook.com/share/r/19tKAd9gNz/ |
+| 93 | https://www.facebook.com/share/r/19uTACwWdj/ |
+| 94 | https://www.facebook.com/share/r/1Gyvza2xYc/ |
+| 95 | https://www.facebook.com/share/r/1RCgmFFmrj/ |
+| 96 | https://www.facebook.com/share/r/18rHi4F9GL/ |
+| 97 | https://www.facebook.com/share/r/1AFfzKdg1P/ |
+
+## Notes and caveats
+
+- **Audio.** Almost every reel is music only. Only a few carry words: entry 68 has an English voiceover (transcribed in its brief), 66 and 78 have a sung Spanish lyric, 81 has no audio track at all.
+- **Not every entry is a site.** 68 is a tutorial-style reel rather than a site showcase, and 86 is a montage of several sites in one clip. Their briefs say so.
+- **Real templates.** 82 and 83 point at templates that actually exist: `bestwebsitetemplate.com/templates/shopify/spin` and `bestwebsitetemplate.com/templates/webflow/visto`.
+- **Creators' claims.** "Made with one prompt", "Claude built this", template scores, revenue figures: those are the creators' claims, unverified, and the briefs label them as such.
+- **Illegible text.** AI-generated body copy is often garbled. Where the frames could not be read, the brief marks the text as unreadable instead of inventing words (e.g. 66, 70).
+- **Downloads.** All 29 reels in the 61-89 range downloaded and converted (H.264 + AAC, 720 px wide, faststart) so they play in a browser and in WhatsApp. None of the links failed.
