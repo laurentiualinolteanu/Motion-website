@@ -2,6 +2,18 @@
 
 89 animated-site reels (WhatsApp, 17 Oct - 12 Dec 2026), each turned into a numbered pair of files: a **brief PDF** and the **video** of the reel. The briefs are written so Claude Code can rebuild the motion without watching the video.
 
+## The skill (installs once)
+
+`skills/motion-site-builder/` is a Claude Code skill built from these briefs. It holds the house style extracted from all 88: 14 section archetypes, 8 palette families, 5 type pairings, 12 motion recipes with the timings from the briefs, and an index of every entry. With it installed, Claude builds from the library without re-reading the PDFs.
+
+```bash
+git clone https://github.com/laurentiualinolteanu/Motion-website.git ~/Motion-website
+mkdir -p ~/.claude/skills
+ln -s ~/Motion-website/skills/motion-site-builder ~/.claude/skills/motion-site-builder
+```
+
+Then type `/motion-site-builder` in Claude Code, or just ask for an animated one-page site and it loads by itself. To skip the clone, copy the folder instead (`cp -r ~/Motion-website/skills/motion-site-builder ~/.claude/skills/`); the skill then reads the two or three briefs it needs from this repo on GitHub. Full steps: `skills/motion-site-builder/INSTALL.md`.
+
 ## What is in the folder
 
 One numbered pair per entry, same number on both files, so they sort in the same order as the source list:
@@ -17,8 +29,8 @@ Read the pair as: **brief first, video next**. The brief is the text; the video 
 ## How to use it from Claude Code
 
 ```bash
-git clone https://github.com/laurentiualinolteanu/Fast-Visual-Difference.git
-cd Fast-Visual-Difference/motion-websites
+git clone https://github.com/laurentiualinolteanu/Motion-website.git
+cd Motion-website
 ls "61."*                      # the pair for entry 61
 ```
 
