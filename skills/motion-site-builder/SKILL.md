@@ -15,7 +15,7 @@ Do not use it for multi-page apps, dashboards, checkout flows, documentation, or
 
 ## The library
 
-The briefs live in the repo this skill came from: `NN. Brief <Brand>.pdf` and `NN. Video <Brand>.mp4`, at the repo root, two levels above this folder. `index.md` lists every entry with its number, brand, vertical and reel link.
+The briefs live in the repo this skill came from: `NN. Brief <Brand>.pdf` and `NN. Video <Brand>.mp4`, at the repo root, two levels above this folder. `index.md` lists every entry with its number, brand, vertical and reel link. Whenever a new entry is appended to the library, add its row to `index.md` here.
 
 Where to look for a brief, in order:
 
