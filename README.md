@@ -148,9 +148,9 @@ Entries **61-89** were built from the reels by one pass; **1-60** are the other 
 
 ### Appendix: live pages and related reels (not part of the 90)
 
-These are not numbered entries: they are the real, live pages and the extra reels the source list collects separately.
+These are not numbered entries: they are the real, live pages and the extra reels the source list collects separately. Their numbers are positions in that source list, so they are not entry numbers and do not follow on from the index above.
 
-| # | Link |
+| Source # | Link |
 |---|---|
 | 90 | https://www.facebook.com/share/r/1CHucxkuem/ |
 | 91 | https://www.facebook.com/share/r/155ReJqu8wd/ |
