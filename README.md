@@ -1,6 +1,6 @@
 # motion-websites
 
-89 animated-site reels (WhatsApp, 17 Oct - 12 Dec 2026), each turned into a numbered pair of files: a **brief PDF** and the **video** of the reel. The briefs are written so Claude Code can rebuild the motion without watching the video.
+90 animated-site reels (WhatsApp, 17 Oct - 12 Dec 2026), each turned into a numbered pair of files: a **brief PDF** and the **video** of the reel. The briefs are written so Claude Code can rebuild the motion without watching the video.
 
 ## The skill (installs once)
 
@@ -142,10 +142,11 @@ To work on several at once, point Claude Code at the whole folder:
 | 87 | Jan Mraz Portfolio | `87. Brief Jan Mraz Portfolio.pdf` + `87. Video Jan Mraz Portfolio.mp4` | [reel](https://www.facebook.com/share/r/1ALuspJCd1/) |
 | 88 | Altitude Jets | `88. Brief Altitude Jets.pdf` + `88. Video Altitude Jets.mp4` | [reel](https://www.facebook.com/share/r/1ACXS4K8Rh/) |
 | 89 | Montfort Trading | `89. Brief Montfort Trading.pdf` + `89. Video Montfort Trading.mp4` | [reel](https://www.facebook.com/share/r/1EP9eoyAYx/) |
+| 90 | Fixing AI Generated Websites (6 makeovers) | `90. Brief Fixing AI Generated Websites.pdf` + `90. Video Fixing AI Generated Websites.mp4` | [reel](https://www.facebook.com/share/r/1DRjT8EDzL/) |
 
-Entries **61-89** were built from the reels by one pass; **1-60** are the other two ranges, filled in by the other agents in the same folder.
+Entries **61-89** were built from the reels by one pass; **1-60** are the other two ranges, filled in by the other agents in the same folder. **90** was added on its own, after the rest.
 
-### Appendix: live pages and related reels (not part of the 89)
+### Appendix: live pages and related reels (not part of the 90)
 
 These are not numbered entries: they are the real, live pages and the extra reels the source list collects separately.
 
