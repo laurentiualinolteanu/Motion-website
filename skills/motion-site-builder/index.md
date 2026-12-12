@@ -1,8 +1,8 @@
 # Entry index
 
-All 89 numbered entries from the library, with the vertical and the source reel. Use it to pick the two or three references a new brief needs (see `SKILL.md`, step 1), then read those brief PDFs and nothing else.
+All 90 numbered entries from the library, with the vertical and the source reel (entries 1-89 plus 90; #48 has no brief or video). Use it to pick the two or three references a new brief needs (see `SKILL.md`, step 1), then read those brief PDFs and nothing else.
 
-Brief format differs by range: 1-30 are one-column packs (what the clip shows, on-screen text, a paste-ready brief); 31-60 are two-column packs with STACK, VISUAL LANGUAGE, STRUCTURE AND SCROLL, MOTION, CONTENT and DELIVERABLE; 61-89 add explicit motion timings and constraints in the brief. All three read the same way for building: structure first, then motion, then copy.
+Brief format differs by range: 1-30 are one-column packs (what the clip shows, on-screen text, a paste-ready brief); 31-60 are two-column packs with STACK, VISUAL LANGUAGE, STRUCTURE AND SCROLL, MOTION, CONTENT and DELIVERABLE; 61-90 add explicit motion timings and constraints in the brief. All three read the same way for building: structure first, then motion, then copy.
 
 | # | Brand / concept | Vertical | Reel |
 |---|---|---|---|
