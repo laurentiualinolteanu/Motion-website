@@ -15,7 +15,13 @@ Do not use it for multi-page apps, dashboards, checkout flows, documentation, or
 
 ## The library
 
-The briefs sit next to this skill in the same repo: `NN. Brief <Brand>.pdf` and `NN. Video <Brand>.mp4`. `index.md` lists every entry with its number, brand, vertical and reel link.
+The briefs live in the repo this skill came from: `NN. Brief <Brand>.pdf` and `NN. Video <Brand>.mp4`, at the repo root, two levels above this folder. `index.md` lists every entry with its number, brand, vertical and reel link.
+
+Where to look for a brief, in order:
+
+1. If the repo is cloned, `<repo>/NN. Brief <Brand>.pdf`. A symlinked install keeps this path working; a copied install does not, so ask for the clone path or use step 2.
+2. If only this folder is installed, read the brief from GitHub: `https://raw.githubusercontent.com/laurentiualinolteanu/Motion-website/main/NN.%20Brief%20<Brand>.pdf` (URL-encode the space and any accented character), or open the same path on github.com.
+3. If neither is reachable, say so and build from the archetypes and recipes here alone, and tell the user which entry you would have read.
 
 Read only what you pick: two or three briefs, page 1 only. Page 1 holds the on-screen copy in order and a paste-ready English brief with STACK, VISUAL LANGUAGE, STRUCTURE AND SCROLL, MOTION and CONTENT. Pages 2 and up are timestamped frames; open them, or the video, only when timing or easing is unclear.
 
