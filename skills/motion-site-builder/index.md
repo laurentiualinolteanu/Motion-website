@@ -1,0 +1,103 @@
+# Entry index
+
+All 89 numbered entries from the library, with the vertical and the source reel. Use it to pick the two or three references a new brief needs (see `SKILL.md`, step 1), then read those brief PDFs and nothing else.
+
+Brief format differs by range: 1-30 are one-column packs (what the clip shows, on-screen text, a paste-ready brief); 31-60 are two-column packs with STACK, VISUAL LANGUAGE, STRUCTURE AND SCROLL, MOTION, CONTENT and DELIVERABLE; 61-89 add explicit motion timings and constraints in the brief. All three read the same way for building: structure first, then motion, then copy.
+
+| # | Brand / concept | Vertical | Reel |
+|---|---|---|---|
+| 1 | AURÉLLE (skincare) | Skincare | [reel](https://www.facebook.com/share/r/1L3wNm8LRE/) |
+| 2 | Rosé Atelier (beauty) | Beauty studio | [reel](https://www.facebook.com/share/r/1DVgeHXPts/) |
+| 3 | VELORA PARFUM | Fragrance | [reel](https://www.facebook.com/share/r/1MH86rEK7v/) |
+| 4 | Floare → seră → sticlă (scroll) | Skincare (unnamed) | [reel](https://www.facebook.com/share/r/1Us3eR6UoP/) |
+| 5 | VESPER (parfum) | Fragrance | [reel](https://www.facebook.com/share/r/19866eVV3g/) |
+| 6 | HARD AGATE (parfum) | Fragrance | [reel](https://www.facebook.com/share/r/1CCnWFG3Y1/) |
+| 7 | ETERA (parfum) | Fragrance | [reel](https://www.facebook.com/share/r/1ZTdGUN9Jn/) |
+| 8 | Ascenta (skincare cu bujor) | Skincare | [reel](https://www.facebook.com/share/r/1DvySVkyJi/) |
+| 9 | Aera (skincare, Ascenta) | Skincare shop | [reel](https://www.facebook.com/share/r/1HEY89Hh6d/) |
+| 10 | HIGO (parfum de smochine) | Fragrance | [reel](https://www.facebook.com/share/r/1CFWy2SH19/) |
+| 11 | LUNEA PARFUM | Fragrance | [reel](https://www.facebook.com/share/r/1EdBd7643n/) |
+| 12 | MIDNIGHT BREW (cafea) | Coffee shop | [reel](https://www.facebook.com/share/r/19MYR4rYKs/) |
+| 13 | Bakery (cinnamon roll) | Bakery | [reel](https://www.facebook.com/share/r/1F6q91xwwp/) |
+| 14 | KAZE RAMEN | Ramen restaurant | [reel](https://www.facebook.com/share/r/19jCGrJLzv/) |
+| 15 | GRID (waffle dessert) | Dessert | [reel](https://www.facebook.com/share/r/1JqRaBjEVd/) |
+| 16 | ASCENTA (apă cu pepene) | Beverage | [reel](https://www.facebook.com/share/r/1JKgqSgndV/) |
+| 17 | al Canevon (vin, Italia) | Winery | [reel](https://www.facebook.com/share/r/18hD5Lh95Y/) |
+| 18 | Organimo (sea moss) | Supplements | [reel](https://www.facebook.com/share/r/1BX1ec4EYE/) |
+| 19 | SWIRL (cafenea) | Coffee shop | [reel](https://www.facebook.com/share/r/1C7w3bUL6p/) |
+| 20 | SLICE RUSH (pizzerie) | Pizzeria | [reel](https://www.facebook.com/share/r/19mFnedxeR/) |
+| 21 | RESTURANTO (template restaurant) | Restaurant | [reel](https://www.facebook.com/share/r/19nucKe4xQ/) |
+| 22 | KAIRO SUSHI | Sushi restaurant | [reel](https://www.facebook.com/share/r/1CQQ4udph2/) |
+| 23 | Cafea, origine (wearebrand) | Specialty coffee | [reel](https://www.facebook.com/share/r/1KVJNJWyNV/) |
+| 24 | More (matcha) | Matcha protein | [reel](https://www.facebook.com/share/r/1F75U3oEeS/) |
+| 25 | NOIR (cafea) | Coffee shop | [reel](https://www.facebook.com/share/r/1M2gzdJ46g/) |
+| 26 | All Star Burgers | Burgers | [reel](https://www.facebook.com/share/r/18yuDpUTn3/) |
+| 27 | Ciocolată (Abhay) | Chocolate | [reel](https://www.facebook.com/share/r/1QXimxpgd2/) |
+| 28 | NOIR & GOLD (ciocolată) | Chocolate | [reel](https://www.facebook.com/share/r/1A44ggH4zK/) |
+| 29 | Burger site (wearebrand, text în franceză) | Burgers | [reel](https://www.facebook.com/share/r/19p8eyeTU4/) |
+| 30 | Glass Berry (tanghulu) | Candy (tanghulu) | [reel](https://www.facebook.com/share/r/1MXymq9tGE/) |
+| 31 | Cafenea (Landingpageworks) | Coffee shop, 3D | [reel](https://www.facebook.com/share/r/1JbpXA25PY/) |
+| 32 | Distilerie de whiskey | Whiskey distillery | [reel](https://www.facebook.com/share/r/1D3qxM1R29/) |
+| 33 | PALMO COCONUT | Coconut water | [reel](https://www.facebook.com/share/r/1SveT7YtqJ/) |
+| 34 | BAYOU (sandwich) | Sandwich shop | [reel](https://www.facebook.com/share/r/1GEuu6bNxP/) |
+| 35 | AURÉA (ceai) | Tea | [reel](https://www.facebook.com/share/r/1ChizRrB2e/) |
+| 36 | Croissant de Crăciun | Patisserie | [reel](https://www.facebook.com/share/r/1DVUwxzG8c/) |
+| 37 | Restaurant cu taco construit la scroll | Taco restaurant | [reel](https://www.facebook.com/share/r/1A9YC5kL6H/) |
+| 38 | ATELIER ÉLAN (bijuterii) | Jewellery | [reel](https://www.facebook.com/share/r/18VEpdqL6r/) |
+| 39 | MAISON PEARL (bijuterii) | Jewellery | [reel](https://www.facebook.com/share/r/19kmh2aK6V/) |
+| 40 | AURUM ATELIER (bijuterii) | Jewellery | [reel](https://www.facebook.com/share/r/1A6Ly24cHG/) |
+| 41 | Opal (bijuterii, Ascenta) | Jewellery | [reel](https://www.facebook.com/share/r/1CfhFzufVs/) |
+| 42 | TEMPUS (ceasuri) | Watches | [reel](https://www.facebook.com/share/r/1D25pPP1fp/) |
+| 43 | Gilt Foundry (ceasuri) | Watches | [reel](https://www.facebook.com/share/r/1CWaAoLbzx/) |
+| 44 | MERIDIAN (case de lux) | Real estate | [reel](https://www.facebook.com/share/r/1CBUrL46VC/) |
+| 45 | Imobiliare de lux, Dubai (DX Asad) | Real estate | [reel](https://www.facebook.com/share/r/1EzWyn8mEs/) |
+| 46 | MERIDIAN (vilă: construcție → interior) | Real estate | [reel](https://www.facebook.com/share/r/1DaGxUdfmJ/) |
+| 47 | SOLENNE (design-build) | Design-build | [reel](https://www.facebook.com/share/r/1KJzxncHHc/) |
+| 48 | The Oriel (imobiliare de lux) _(no brief or video in the repo: the reel needs an account to download)_ | Real estate | [reel](https://www.facebook.com/share/r/1LpAhiT7nk/) |
+| 49 | Reposé Residence (SAION Properties) | Real estate | [reel](https://www.facebook.com/share/r/1DzW9ZU9Yt/) |
+| 50 | Omnya Lab Homes | Home builder | [reel](https://www.facebook.com/share/r/1MBPuBgbcr/) |
+| 51 | NEWGEN INTERIORS | Interior design | [reel](https://www.facebook.com/share/r/1Bsb3zduoE/) |
+| 52 | Abhay Villa | Architecture | [reel](https://www.facebook.com/share/r/1NXHuJjnaW/) |
+| 53 | Abhay Constructions | Construction | [reel](https://www.facebook.com/share/r/1EAU6KsYHM/) |
+| 54 | NOVA (imobiliare) | Real estate | [reel](https://www.facebook.com/share/r/1BiS1Zwhka/) |
+| 55 | LUXESTATE | Real estate | [reel](https://www.facebook.com/share/r/1A6L2hD5nm/) |
+| 56 | NEWGEN INTERIORS (al doilea reel) | Interior design | [reel](https://www.facebook.com/share/r/1K3qrdNw1S/) |
+| 57 | Gen W Studio (imobiliare 2027) | Real estate | [reel](https://www.facebook.com/share/r/1DytQmN6zJ/) |
+| 58 | Casă de lux pe coastă (Abhay) | Real estate | [reel](https://www.facebook.com/share/r/1MXX4UFLDd/) |
+| 59 | ARDMERE (arhitectură, Rafael Marcos) | Architecture | [reel](https://www.facebook.com/share/r/1EXzMMn5FY/) |
+| 60 | HALCYON (arhitectură) | Architecture | [reel](https://www.facebook.com/share/r/1KRpwhpmSL/) |
+| 61 | Sable | Real estate | [reel](https://www.facebook.com/share/r/19pmJQYE6h/) |
+| 62 | ERA Residences | Real estate | [reel](https://www.facebook.com/share/r/18ZbTcwFR4/) |
+| 63 | OBSIDIAN Detail Studio | Auto detailing | [reel](https://www.facebook.com/share/r/19P8gm27Zj/) |
+| 64 | Abbuilds | Automotive studio | [reel](https://www.facebook.com/share/r/19zVc1Jt7k/) |
+| 65 | AURUM Dubai | Car rental | [reel](https://www.facebook.com/share/r/1dChyHxm1s/) |
+| 66 | TERRA ROYALE | Car dealership | [reel](https://www.facebook.com/share/r/1KDQdBiKt9/) |
+| 67 | VORTEX MOTORS | Motorcycles | [reel](https://www.facebook.com/share/r/1DuTBMrnYY/) |
+| 68 | PawVie | Pet care | [reel](https://www.facebook.com/share/r/1E3exPc6Cm/) |
+| 69 | CICKT | Sports analytics | [reel](https://www.facebook.com/share/r/1MVmb2347c/) |
+| 70 | One Hero Four Businesses | Multi-brand showcase | [reel](https://www.facebook.com/share/r/1CKvsPT95R/) |
+| 71 | United Carriers | Logistics | [reel](https://www.facebook.com/share/r/1JTiUuso6u/) |
+| 72 | LASTDEPT | Sneaker store | [reel](https://www.facebook.com/share/r/19dgZ1YFnW/) |
+| 73 | ICG GALLERY | Interiors and materials | [reel](https://www.facebook.com/share/r/1FHKsBuXno/) |
+| 74 | Thornwick Pest Defense | Pest control | [reel](https://www.facebook.com/share/r/1Ero5Ludb9/) |
+| 75 | The Forgotten Gate | Fantasy concept | [reel](https://www.facebook.com/share/r/1GfCAjQRps/) |
+| 76 | Chesapeake Colors | Holiday lighting | [reel](https://www.facebook.com/share/r/1DmnMNiRkU/) |
+| 77 | VAPOR X | Vape store | [reel](https://www.facebook.com/share/r/1NVsChADZL/) |
+| 78 | APEX CYCLES | Bicycles | [reel](https://www.facebook.com/share/r/1FiUHo6eZw/) |
+| 79 | VELOUR | Fashion | [reel](https://www.facebook.com/share/r/1HqwyCxVdN/) |
+| 80 | Kestrel | Pressure washing | [reel](https://www.facebook.com/share/r/1KJFBDciv3/) |
+| 81 | Empire Fantasy | Fantasy concept | [reel](https://www.facebook.com/share/r/193htPdfxV/) |
+| 82 | Motto Cycle | Bicycles, template | [reel](https://www.facebook.com/share/r/19mMgeGhKd/) |
+| 83 | Visto | AI investment, template | [reel](https://www.facebook.com/share/r/1DeKt2ELcu/) |
+| 84 | AURELIA | Eyewear | [reel](https://www.facebook.com/share/r/1AMiprxvmw/) |
+| 85 | Red Wing | Aviation | [reel](https://www.facebook.com/share/r/1F7CMqCfgH/) |
+| 86 | POV You Mastered 3D Websites | Montage of 3D sites | [reel](https://www.facebook.com/share/r/1JwVKMEeDm/) |
+| 87 | Jan Mraz Portfolio | Portfolio | [reel](https://www.facebook.com/share/r/1ALuspJCd1/) |
+| 88 | Altitude Jets | Aviation | [reel](https://www.facebook.com/share/r/1ACXS4K8Rh/) |
+| 89 | Montfort Trading | Commodities trading | [reel](https://www.facebook.com/share/r/1EP9eoyAYx/) |
+
+## Gaps
+
+- **48, The Oriel** is indexed but has no brief PDF and no video. Its reel link is kept so it can be filled later. Every other entry has both files.
+
+- Reels are Facebook links and may need an account or may expire. The brief PDF is the durable source; the video is only for timing and easing.
