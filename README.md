@@ -1,6 +1,6 @@
 # motion-websites
 
-93 animated-site reels (WhatsApp, 17 Oct - 13 Dec 2026), each turned into a numbered pair of files: a **brief PDF** and the **video** of the reel. The briefs are written so Claude Code can rebuild the motion without watching the video.
+94 animated-site reels (WhatsApp, 17 Oct - 13 Dec 2026), each turned into a numbered pair of files: a **brief PDF** and the **video** of the reel. The briefs are written so Claude Code can rebuild the motion without watching the video.
 
 ## The skill (installs once)
 
@@ -146,10 +146,11 @@ To work on several at once, point Claude Code at the whole folder:
 | 91 | NOREN (ramen & night bar) | `91. Brief NOREN Ramen.pdf` + `91. Video NOREN Ramen.mp4` | [reel](https://www.facebook.com/share/r/1A1Erywnb5/) |
 | 92 | Volta Restaurant (brandmotion.dev template) | `92. Brief Volta Restaurant.pdf` + `92. Video Volta Restaurant.mp4` | [reel](https://www.facebook.com/share/r/1CLrikDbpu/) |
 | 93 | SIP THEORY (six-flavour boba hero) | `93. Brief Sip Theory.pdf` + `93. Video Sip Theory.mp4` | [reel](https://www.facebook.com/share/r/1AGTRad8XT/) |
+| 94 | Websites in 2026 (Belvédère + Active Theory) | `94. Brief Websites in 2026.pdf` + `94. Video Websites in 2026.mp4` | [reel](https://www.facebook.com/share/r/1FEUkSa4XK/) |
 
-Entries **61-89** were built from the reels by one pass; **1-60** are the other two ranges, filled in by the other agents in the same folder. **90** to **93** were added on their own, after the rest.
+Entries **61-89** were built from the reels by one pass; **1-60** are the other two ranges, filled in by the other agents in the same folder. **90** to **94** were added on their own, after the rest.
 
-### Appendix: live pages and related reels (not part of the 93)
+### Appendix: live pages and related reels (not part of the 94)
 
 These are not numbered entries: they are the real, live pages and the extra reels the source list collects separately. Their numbers are positions in that source list, so they are not entry numbers and do not follow on from the index above.
 
@@ -168,6 +169,7 @@ These are not numbered entries: they are the real, live pages and the extra reel
 
 - **Audio.** Almost every reel is music only. Only a few carry words: entry 68 has an English voiceover (transcribed in its brief), 66 and 78 have a sung Spanish lyric, 81 has no audio track at all.
 - **Not every entry is a site.** 68 is a tutorial-style reel rather than a site showcase, and 86 is a montage of several sites in one clip. Their briefs say so.
+- **Two sites, one clip.** 94 shows two pages back to back, a French property development and the Active Theory studio portfolio, with no tutorial and no call to action. Its brief gives one prompt for each pattern.
 - **A promo, not a site.** 92 is a promo for brandmotion.dev, a paid template library: it demos one template (a restaurant page) and then shows the copy-the-prompt workflow. Its brief says so.
 - **Real templates.** 82 and 83 point at templates that actually exist: `bestwebsitetemplate.com/templates/shopify/spin` and `bestwebsitetemplate.com/templates/webflow/visto`.
 - **Creators' claims.** "Made with one prompt", "Claude built this", template scores, revenue figures: those are the creators' claims, unverified, and the briefs label them as such.
