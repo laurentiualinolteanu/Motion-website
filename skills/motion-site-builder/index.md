@@ -1,8 +1,8 @@
 # Entry index
 
-All 93 numbered entries from the library, with the vertical and the source reel (entries 1-90 plus 91, 92 and 93; #48 has no brief or video). Use it to pick the two or three references a new brief needs (see `SKILL.md`, step 1), then read those brief PDFs and nothing else.
+All 94 numbered entries from the library, with the vertical and the source reel (entries 1-90 plus 91 to 94; #48 has no brief or video). Use it to pick the two or three references a new brief needs (see `SKILL.md`, step 1), then read those brief PDFs and nothing else.
 
-Brief format differs by range: 1-30 are one-column packs (what the clip shows, on-screen text, a paste-ready brief); 31-60 are two-column packs with STACK, VISUAL LANGUAGE, STRUCTURE AND SCROLL, MOTION, CONTENT and DELIVERABLE; 61-93 add explicit motion timings and constraints in the brief. All three read the same way for building: structure first, then motion, then copy.
+Brief format differs by range: 1-30 are one-column packs (what the clip shows, on-screen text, a paste-ready brief); 31-60 are two-column packs with STACK, VISUAL LANGUAGE, STRUCTURE AND SCROLL, MOTION, CONTENT and DELIVERABLE; 61-94 add explicit motion timings and constraints in the brief. All three read the same way for building: structure first, then motion, then copy.
 
 | # | Brand / concept | Vertical | Reel |
 |---|---|---|---|
@@ -100,6 +100,7 @@ Brief format differs by range: 1-30 are one-column packs (what the clip shows, o
 | 91 | NOREN (ramen & night bar) | Restaurant / ramen bar | [reel](https://www.facebook.com/share/r/1A1Erywnb5/) |
 | 92 | Volta Restaurant (brandmotion.dev template) | Restaurant / template promo | [reel](https://www.facebook.com/share/r/1CLrikDbpu/) |
 | 93 | SIP THEORY (six-flavour boba hero) | Beverage / drinks | [reel](https://www.facebook.com/share/r/1AGTRad8XT/) |
+| 94 | Websites in 2026 (Belvédère + Active Theory) | Two sites: property + studio | [reel](https://www.facebook.com/share/r/1FEUkSa4XK/) |
 
 ## Gaps
 
