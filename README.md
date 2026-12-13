@@ -1,6 +1,6 @@
 # motion-websites
 
-94 animated-site reels (WhatsApp, 17 Oct - 13 Dec 2026), each turned into a numbered pair of files: a **brief PDF** and the **video** of the reel. The briefs are written so Claude Code can rebuild the motion without watching the video.
+95 animated-site reels (WhatsApp, 17 Oct - 13 Dec 2026), each turned into a numbered pair of files: a **brief PDF** and the **video** of the reel. The briefs are written so Claude Code can rebuild the motion without watching the video.
 
 ## The skill (installs once)
 
@@ -147,10 +147,11 @@ To work on several at once, point Claude Code at the whole folder:
 | 92 | Volta Restaurant (brandmotion.dev template) | `92. Brief Volta Restaurant.pdf` + `92. Video Volta Restaurant.mp4` | [reel](https://www.facebook.com/share/r/1CLrikDbpu/) |
 | 93 | SIP THEORY (six-flavour boba hero) | `93. Brief Sip Theory.pdf` + `93. Video Sip Theory.mp4` | [reel](https://www.facebook.com/share/r/1AGTRad8XT/) |
 | 94 | Websites in 2026 (Belvédère + Active Theory) | `94. Brief Websites in 2026.pdf` + `94. Video Websites in 2026.mp4` | [reel](https://www.facebook.com/share/r/1FEUkSa4XK/) |
+| 95 | Chronos Type-0 (watch) | `95. Brief Chronos Type-0.pdf` + `95. Video Chronos Type-0.mp4` | [reel](https://www.facebook.com/share/r/1e9Ge9jKJz/) |
 
-Entries **61-89** were built from the reels by one pass; **1-60** are the other two ranges, filled in by the other agents in the same folder. **90** to **94** were added on their own, after the rest.
+Entries **61-89** were built from the reels by one pass; **1-60** are the other two ranges, filled in by the other agents in the same folder. **90** to **95** were added on their own, after the rest.
 
-### Appendix: live pages and related reels (not part of the 94)
+### Appendix: live pages and related reels (not part of the 95)
 
 These are not numbered entries: they are the real, live pages and the extra reels the source list collects separately. Their numbers are positions in that source list, so they are not entry numbers and do not follow on from the index above.
 
