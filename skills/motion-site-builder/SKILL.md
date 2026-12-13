@@ -5,7 +5,7 @@ description: Build a one-page, scroll-driven marketing site in the house style o
 
 # Motion site builder
 
-Turn a one-page brief into a site that moves the way the reference library moves. This skill holds the house style, so you do not re-read 88 synthesis PDFs on every job.
+Turn a one-page brief into a site that moves the way the reference library moves. This skill holds the house style, so you do not re-read the whole library of PDFs on every job.
 
 ## When to use it
 
@@ -31,7 +31,7 @@ Never read all of them. The patterns below are the extraction.
 
 Three passes, in this order. Stop at the first entry that wins on all three.
 
-1. **Vertical.** What business is it? Beauty, coffee, property, watches, automotive, services, fantasy. `index.md` covers 89 verticals across 90 indexed entries (entry 48 has no brief or video).
+1. **Vertical.** What business is it? Beauty, coffee, property, watches, automotive, services, fantasy. `index.md` lists every entry in the library with its vertical (entry 48 has no brief or video).
 2. **Motion mechanism.** What actually moves? Product assembly, colour-block chapters, scene crossfade, build sequence, mask reveal, interactive demo. Match the mechanism, not the mood.
 3. **Tone.** Palette family from `references/palettes.md`, type pairing from `references/typography.md`.
 
@@ -49,7 +49,7 @@ State the numbers you used and why, in one line, before you build.
 ## Step 2: scaffold
 
 - Next.js (App Router) + TypeScript + Tailwind. Every entry in the library uses this stack.
-- Motion: GSAP ScrollTrigger + Lenis for scrubbed sequences and pins (most entries). Motion (Framer Motion) for simple reveals and crossfades (61-89). Three.js or React Three Fiber only when the reference is a real 3D object (31, 54, 60, 66, 67, 85, 86). A pre-rendered image sequence is usually cheaper and looks the same on a laptop.
+- Motion: GSAP ScrollTrigger + Lenis for scrubbed sequences and pins (most entries). Motion (Framer Motion) for simple reveals and crossfades (entries 61 and later). Three.js or React Three Fiber only when the reference is a real 3D object (31, 54, 60, 66, 67, 85, 86). A pre-rendered image sequence is usually cheaper and looks the same on a laptop.
 - One component per section in `components/sections/`, composed in `app/page.tsx`. No CMS.
 - Tokens first: colours, type scale, spacing and easing as CSS variables or `tailwind.config.ts` values, taken from the palette and typography references. No hardcoded hex in components.
 
@@ -86,4 +86,4 @@ These come from the briefs and hold for every build.
 - `references/palettes.md` - 8 palette families with hex codes and the entries they come from.
 - `references/typography.md` - display and text pairings, type scale, tracking rules.
 - `references/motion.md` - animation recipes with timings, easing and reduced-motion fallbacks.
-- `index.md` - all 90 indexed entries with number, brand, vertical and reel link (89 verticals; entry 48 has no brief or video).
+- `index.md` - every entry in the library with number, brand, vertical and reel link (entry 48 has no brief or video).
