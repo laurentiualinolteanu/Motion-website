@@ -1,8 +1,8 @@
 # Entry index
 
-All 96 numbered entries from the library, with the vertical and the source reel (entries 1-90 plus 91 to 96; #48 has no brief or video). Use it to pick the two or three references a new brief needs (see `SKILL.md`, step 1), then read those brief PDFs and nothing else.
+All 97 numbered entries from the library, with the vertical and the source reel (entries 1-90 plus 91 to 97; #48 has no brief or video). Use it to pick the two or three references a new brief needs (see `SKILL.md`, step 1), then read those brief PDFs and nothing else.
 
-Brief format differs by range: 1-30 are one-column packs (what the clip shows, on-screen text, a paste-ready brief); 31-60 are two-column packs with STACK, VISUAL LANGUAGE, STRUCTURE AND SCROLL, MOTION, CONTENT and DELIVERABLE; 61-96 add explicit motion timings and constraints in the brief. All three read the same way for building: structure first, then motion, then copy.
+Brief format differs by range: 1-30 are one-column packs (what the clip shows, on-screen text, a paste-ready brief); 31-60 are two-column packs with STACK, VISUAL LANGUAGE, STRUCTURE AND SCROLL, MOTION, CONTENT and DELIVERABLE; 61-97 add explicit motion timings and constraints in the brief. All three read the same way for building: structure first, then motion, then copy.
 
 | # | Brand / concept | Vertical | Reel |
 |---|---|---|---|
@@ -103,6 +103,7 @@ Brief format differs by range: 1-30 are one-column packs (what the clip shows, o
 | 94 | Websites in 2026 (Belvédère + Active Theory) | Two sites: property + studio | [reel](https://www.facebook.com/share/r/1FEUkSa4XK/) |
 | 95 | Chronos Type-0 | Watch product, scroll-scrubbed 3D | [reel](https://www.facebook.com/share/r/1e9Ge9jKJz/) |
 | 96 | Skeuomorphism Dashboard | Finance app UI, skeuomorphic screens | [reel](https://www.facebook.com/reel/1041438578355804) |
+| 97 | Real-Estate Agents | Real estate landing page (agents) | [reel](https://www.facebook.com/share/r/1AC9sFRm59/) |
 
 ## Gaps
 
