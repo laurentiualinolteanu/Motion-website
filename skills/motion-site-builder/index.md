@@ -1,8 +1,8 @@
 # Entry index
 
-All 98 numbered entries from the library, with the vertical and the source reel (entries 1-90 plus 91 to 98; #48 has no brief or video). Use it to pick the two or three references a new brief needs (see `SKILL.md`, step 1), then read those brief PDFs and nothing else.
+All 99 numbered entries from the library, with the vertical and the source reel (entries 1-90 plus 91 to 99; #48 has no brief or video). Use it to pick the two or three references a new brief needs (see `SKILL.md`, step 1), then read those brief PDFs and nothing else.
 
-Brief format differs by range: 1-30 are one-column packs (what the clip shows, on-screen text, a paste-ready brief); 31-60 are two-column packs with STACK, VISUAL LANGUAGE, STRUCTURE AND SCROLL, MOTION, CONTENT and DELIVERABLE; 61-98 add explicit motion timings and constraints in the brief. All three read the same way for building: structure first, then motion, then copy.
+Brief format differs by range: 1-30 are one-column packs (what the clip shows, on-screen text, a paste-ready brief); 31-60 are two-column packs with STACK, VISUAL LANGUAGE, STRUCTURE AND SCROLL, MOTION, CONTENT and DELIVERABLE; 61-99 add explicit motion timings and constraints in the brief. All three read the same way for building: structure first, then motion, then copy.
 
 | # | Brand / concept | Vertical | Reel |
 |---|---|---|---|
@@ -105,6 +105,7 @@ Brief format differs by range: 1-30 are one-column packs (what the clip shows, o
 | 96 | Skeuomorphism Dashboard | Finance app UI, skeuomorphic screens | [reel](https://www.facebook.com/reel/1041438578355804) |
 | 97 | Real-Estate Agents | Real estate landing page (agents) | [reel](https://www.facebook.com/share/r/1AC9sFRm59/) |
 | 98 | Polar Christmas Desserts | Dessert shop, five full-bleed screens | [reel](https://www.facebook.com/share/r/1CR7hsh1Q9/) |
+| 99 | Sarab (penthouse tower) | Luxury residential tower, penthouse landing page | [reel](https://www.facebook.com/share/r/1JWY4A1FBu/) |
 
 ## Gaps
 
