@@ -1,6 +1,6 @@
 # motion-websites
 
-98 animated-site reels (WhatsApp, 17 Oct - 18 Dec 2026), each turned into a numbered pair of files: a **brief PDF** and the **video** of the reel. The briefs are written so Claude Code can rebuild the motion without watching the video.
+99 animated-site reels (WhatsApp, 17 Oct - 18 Dec 2026), each turned into a numbered pair of files: a **brief PDF** and the **video** of the reel. The briefs are written so Claude Code can rebuild the motion without watching the video.
 
 ## The skill (installs once)
 
@@ -151,10 +151,11 @@ To work on several at once, point Claude Code at the whole folder:
 | 96 | Skeuomorphism Dashboard (finance app UI) | `96. Brief Skeuomorphism Dashboard.pdf` + `96. Video Skeuomorphism Dashboard.mp4` | [reel](https://www.facebook.com/reel/1041438578355804) |
 | 97 | Real-Estate Agents (one-page landing concept) | `97. Brief Real-Estate Agents.pdf` + `97. Video Real-Estate Agents.mp4` | [reel](https://www.facebook.com/share/r/1AC9sFRm59/) |
 | 98 | Polar Christmas Desserts (one-product shop concept) | `98. Brief Polar Christmas Desserts.pdf` + `98. Video Polar Christmas Desserts.mp4` | [reel](https://www.facebook.com/share/r/1CR7hsh1Q9/) |
+| 99 | Sarab (penthouse tower concept) | `99. Brief Sarab Penthouse.pdf` + `99. Video Sarab Penthouse.mp4` | [reel](https://www.facebook.com/share/r/1JWY4A1FBu/) |
 
-Entries **61-89** were built from the reels by one pass; **1-60** are the other two ranges, filled in by the other agents in the same folder. **90** to **98** were added on their own, after the rest.
+Entries **61-89** were built from the reels by one pass; **1-60** are the other two ranges, filled in by the other agents in the same folder. **90** to **99** were added on their own, after the rest.
 
-### Appendix: live pages and related reels (not part of the 98)
+### Appendix: live pages and related reels (not part of the 99)
 
 These are not numbered entries: they are the real, live pages and the extra reels the source list collects separately. Their numbers are positions in that source list, so they are not entry numbers and do not follow on from the index above.
 
@@ -179,5 +180,6 @@ These are not numbered entries: they are the real, live pages and the extra reel
 - **Creators' claims.** "Made with one prompt", "Claude built this", template scores, revenue figures: those are the creators' claims, unverified, and the briefs label them as such.
 - **AI copy slips.** 97 reads perfectly as a layout and not as copy: "Enter tybe", "Satisfactions Clints", "Property sells", "Countries & Cites", "Pasture reviews", "Made is Remarkably Simple", one paragraph reused three times, six identical listings, the same review twice, and a 5.0 badge over four green stars. The brief lists them and tells Claude to write clean copy in the same voice.
 - **AI copy slips.** 98 is a five-screen dessert-shop concept whose copy is filler and mostly garbled ("Christmas Dessert Farutiues", "Verne Detistent", "Hevel Crestus", "ETGOE NI NOW"); its brief lists the slips and tells Claude to write clean copy in the same voice. The price $130.90 and the "4.8 (1204 reviews)" row are placeholders.
+- **A concept, and clean copy.** 99 is the one reel in the set whose copy needs no repairs: it is a Dubai penthouse page for a tower called Sarab, filmed off a laptop, with no address bar and no such building behind it (the copy places it at Dubai Harbour, and a search turns up nothing). Its brief quotes the copy as written.
 - **Illegible text.** AI-generated body copy is often garbled. Where the frames could not be read, the brief marks the text as unreadable instead of inventing words (e.g. 66, 70).
 - **Downloads.** All 29 reels in the 61-89 range downloaded and converted (H.264 + AAC, 720 px wide, faststart) so they play in a browser and in WhatsApp. None of the links failed.
