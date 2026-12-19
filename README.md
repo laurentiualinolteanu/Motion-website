@@ -1,6 +1,6 @@
 # motion-websites
 
-104 animated-site reels (WhatsApp, 17 Oct - 19 Dec 2026), each turned into a numbered pair of files: a **brief PDF** and the **video** of the reel. The briefs are written so Claude Code can rebuild the motion without watching the video.
+105 animated-site reels (WhatsApp, 17 Oct - 19 Dec 2026), each turned into a numbered pair of files: a **brief PDF** and the **video** of the reel. The briefs are written so Claude Code can rebuild the motion without watching the video.
 
 ## The skill (installs once)
 
@@ -158,7 +158,7 @@ To work on several at once, point Claude Code at the whole folder:
 | 103 | RETREAT HOMES (modular home, material pickers + build configurator) | `103. Brief Retreat Homes.pdf` + `103. Video Retreat Homes.mp4` | [reel](https://www.facebook.com/share/r/1EvbxHPMUo/) |
 | 104 | STOWBAY (warehouse ops console, 3D digital twin) | `104. Brief Stowbay Dashboard.pdf` + `104. Video Stowbay Dashboard.mp4` | [reel](https://www.facebook.com/share/r/1CPBevMgz4/) |
 
-Entries **61-89** were built from the reels by one pass; **1-60** are the other two ranges, filled in by the other agents in the same folder. **90** to **104** were added on their own, after the rest.
+Entries **61-89** were built from the reels by one pass; **1-60** are the other two ranges, filled in by the other agents in the same folder. **90** to **105** were added on their own, after the rest.
 
 ### Appendix: live pages and related reels (not part of the 103)
 
@@ -174,6 +174,7 @@ These are not numbered entries: they are the real, live pages and the extra reel
 | 95 | https://www.facebook.com/share/r/1RCgmFFmrj/ |
 | 96 | https://www.facebook.com/share/r/18rHi4F9GL/ |
 | 97 | https://www.facebook.com/share/r/1AFfzKdg1P/ |
+| 105 | CODEXR UI (delivery-ops dashboard concept) | `105. Brief CODEXR UI.pdf` + `105. Video CODEXR UI.mp4` | [reel](https://www.facebook.com/share/r/1PM1hY7ues/) |
 
 ## Notes and caveats
 
