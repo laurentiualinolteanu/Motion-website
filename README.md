@@ -157,10 +157,11 @@ To work on several at once, point Claude Code at the whole folder:
 | 102 | NEPHELE (fictional Dubai tower, residence-selection flow) | `102. Brief NEPHELE Residences.pdf` + `102. Video NEPHELE Residences.mp4` | [reel](https://www.facebook.com/share/r/1CXkFt2NX6/) |
 | 103 | RETREAT HOMES (modular home, material pickers + build configurator) | `103. Brief Retreat Homes.pdf` + `103. Video Retreat Homes.mp4` | [reel](https://www.facebook.com/share/r/1EvbxHPMUo/) |
 | 104 | STOWBAY (warehouse ops console, 3D digital twin) | `104. Brief Stowbay Dashboard.pdf` + `104. Video Stowbay Dashboard.mp4` | [reel](https://www.facebook.com/share/r/1CPBevMgz4/) |
+| 105 | CODEXR UI (delivery-ops dashboard concept) | `105. Brief CODEXR UI.pdf` + `105. Video CODEXR UI.mp4` | [reel](https://www.facebook.com/share/r/1PM1hY7ues/) |
 
 Entries **61-89** were built from the reels by one pass; **1-60** are the other two ranges, filled in by the other agents in the same folder. **90** to **105** were added on their own, after the rest.
 
-### Appendix: live pages and related reels (not part of the 103)
+### Appendix: live pages and related reels (not part of the 105)
 
 These are not numbered entries: they are the real, live pages and the extra reels the source list collects separately. Their numbers are positions in that source list, so they are not entry numbers and do not follow on from the index above.
 
@@ -174,7 +175,6 @@ These are not numbered entries: they are the real, live pages and the extra reel
 | 95 | https://www.facebook.com/share/r/1RCgmFFmrj/ |
 | 96 | https://www.facebook.com/share/r/18rHi4F9GL/ |
 | 97 | https://www.facebook.com/share/r/1AFfzKdg1P/ |
-| 105 | CODEXR UI (delivery-ops dashboard concept) | `105. Brief CODEXR UI.pdf` + `105. Video CODEXR UI.mp4` | [reel](https://www.facebook.com/share/r/1PM1hY7ues/) |
 
 ## Notes and caveats
 
