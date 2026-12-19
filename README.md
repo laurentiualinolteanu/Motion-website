@@ -1,6 +1,6 @@
 # motion-websites
 
-101 animated-site reels (WhatsApp, 17 Oct - 18 Dec 2026), each turned into a numbered pair of files: a **brief PDF** and the **video** of the reel. The briefs are written so Claude Code can rebuild the motion without watching the video.
+102 animated-site reels (WhatsApp, 17 Oct - 19 Dec 2026), each turned into a numbered pair of files: a **brief PDF** and the **video** of the reel. The briefs are written so Claude Code can rebuild the motion without watching the video.
 
 ## The skill (installs once)
 
@@ -154,10 +154,11 @@ To work on several at once, point Claude Code at the whole folder:
 | 99 | Sarab (penthouse tower concept) | `99. Brief Sarab Penthouse.pdf` + `99. Video Sarab Penthouse.mp4` | [reel](https://www.facebook.com/share/r/1JWY4A1FBu/) |
 | 100 | AURUM (specialty coffee roastery concept) | `100. Brief AURUM Coffee.pdf` + `100. Video AURUM Coffee.mp4` | [reel](https://www.facebook.com/share/r/1CgftuNYkr/) |
 | 101 | VELLORA (luxury handbag brand concept) | `101. Brief VELLORA Handbags.pdf` + `101. Video VELLORA Handbags.mp4` | [reel](https://www.facebook.com/share/r/1Eg9GyqsWS/) |
+| 102 | NEPHELE (fictional Dubai tower, residence-selection flow) | `102. Brief NEPHELE Residences.pdf` + `102. Video NEPHELE Residences.mp4` | [reel](https://www.facebook.com/share/r/1CXkFt2NX6/) |
 
-Entries **61-89** were built from the reels by one pass; **1-60** are the other two ranges, filled in by the other agents in the same folder. **90** to **101** were added on their own, after the rest.
+Entries **61-89** were built from the reels by one pass; **1-60** are the other two ranges, filled in by the other agents in the same folder. **90** to **102** were added on their own, after the rest.
 
-### Appendix: live pages and related reels (not part of the 101)
+### Appendix: live pages and related reels (not part of the 102)
 
 These are not numbered entries: they are the real, live pages and the extra reels the source list collects separately. Their numbers are positions in that source list, so they are not entry numbers and do not follow on from the index above.
 
@@ -182,6 +183,7 @@ These are not numbered entries: they are the real, live pages and the extra reel
 - **Creators' claims.** "Made with one prompt", "Claude built this", template scores, revenue figures: those are the creators' claims, unverified, and the briefs label them as such.
 - **AI copy slips.** 97 reads perfectly as a layout and not as copy: "Enter tybe", "Satisfactions Clints", "Property sells", "Countries & Cites", "Pasture reviews", "Made is Remarkably Simple", one paragraph reused three times, six identical listings, the same review twice, and a 5.0 badge over four green stars. The brief lists them and tells Claude to write clean copy in the same voice.
 - **AI copy slips.** 98 is a five-screen dessert-shop concept whose copy is filler and mostly garbled ("Christmas Dessert Farutiues", "Verne Detistent", "Hevel Crestus", "ETGOE NI NOW"); its brief lists the slips and tells Claude to write clean copy in the same voice. The price $130.90 and the "4.8 (1204 reviews)" row are placeholders.
-- **Concepts, and clean copy.** 99 and 100 are the two reels in the set whose copy needs no repairs. 99 is a Dubai penthouse page for a tower called Sarab, filmed off a laptop, with no address bar and no such building behind it (the copy places it at Dubai Harbour, and a search turns up nothing); its brief quotes the copy as written. 100 is a specialty coffee roastery called AURUM, also filmed off a laptop with no browser chrome, and its copy reads as written English throughout, including the stats row (93 °C, 9 bar, 27 s) that matches the body copy.
+- **Concepts, and clean copy.** 99 and 100 are among the reels in the set whose copy needs no repairs. 99 is a Dubai penthouse page for a tower called Sarab, filmed off a laptop, with no address bar and no such building behind it (the copy places it at Dubai Harbour, and a search turns up nothing); its brief quotes the copy as written. 100 is a specialty coffee roastery called AURUM, also filmed off a laptop with no browser chrome, and its copy reads as written English throughout, including the stats row (93 °C, 9 bar, 27 s) that matches the body copy.
+- **The most complete flow, and it says it is fictional.** 102 is a Dubai tower called NEPHELE, filmed off a laptop like 99 and 100: four dark presentation sections, then a working inventory (floors drawn lit, outlined or dark on the tower itself, a cream floor-plan route, then one residence with its price, view and payment plan). A fixed pill on every screen reads FICTIONAL DEVELOPMENT, "prices and availability are illustrative — why this page exists", which is the honesty device to reuse on any speculative build you show a client. Its brief is the one to read for a developer site.
 - **Illegible text.** AI-generated body copy is often garbled. Where the frames could not be read, the brief marks the text as unreadable instead of inventing words (e.g. 66, 70).
 - **Downloads.** All 29 reels in the 61-89 range downloaded and converted (H.264 + AAC, 720 px wide, faststart) so they play in a browser and in WhatsApp. None of the links failed.
