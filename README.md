@@ -1,6 +1,6 @@
 # motion-websites
 
-105 animated-site reels (WhatsApp, 17 Oct - 19 Dec 2026), each turned into a numbered pair of files: a **brief PDF** and the **video** of the reel. The briefs are written so Claude Code can rebuild the motion without watching the video.
+106 animated-site reels (WhatsApp, 17 Oct - 21 Dec 2026), each turned into a numbered pair of files: a **brief PDF** and the **video** of the reel. The briefs are written so Claude Code can rebuild the motion without watching the video.
 
 ## The skill (installs once)
 
@@ -158,10 +158,11 @@ To work on several at once, point Claude Code at the whole folder:
 | 103 | RETREAT HOMES (modular home, material pickers + build configurator) | `103. Brief Retreat Homes.pdf` + `103. Video Retreat Homes.mp4` | [reel](https://www.facebook.com/share/r/1EvbxHPMUo/) |
 | 104 | STOWBAY (warehouse ops console, 3D digital twin) | `104. Brief Stowbay Dashboard.pdf` + `104. Video Stowbay Dashboard.mp4` | [reel](https://www.facebook.com/share/r/1CPBevMgz4/) |
 | 105 | CODEXR UI (delivery-ops dashboard concept) | `105. Brief CODEXR UI.pdf` + `105. Video CODEXR UI.mp4` | [reel](https://www.facebook.com/share/r/1PM1hY7ues/) |
+| 106 | ALDER KITCHENS (Perth kitchen-renovation demo, trust-led local-service site) | `106. Brief Alder Kitchens.pdf` + `106. Video Alder Kitchens.mp4` | [reel](https://www.facebook.com/share/r/193fTaD2aa/) |
 
-Entries **61-89** were built from the reels by one pass; **1-60** are the other two ranges, filled in by the other agents in the same folder. **90** to **105** were added on their own, after the rest.
+Entries **61-89** were built from the reels by one pass; **1-60** are the other two ranges, filled in by the other agents in the same folder. **90** to **106** were added on their own, after the rest.
 
-### Appendix: live pages and related reels (not part of the 105)
+### Appendix: live pages and related reels (not part of the 106)
 
 These are not numbered entries: they are the real, live pages and the extra reels the source list collects separately. Their numbers are positions in that source list, so they are not entry numbers and do not follow on from the index above.
 
@@ -190,6 +191,7 @@ These are not numbered entries: they are the real, live pages and the extra reel
 - **The most complete flow, and it says it is fictional.** 102 is a Dubai tower called NEPHELE, filmed off a laptop like 99 and 100: four dark presentation sections, then a working inventory (floors drawn lit, outlined or dark on the tower itself, a cream floor-plan route, then one residence with its price, view and payment plan). A fixed pill on every screen reads FICTIONAL DEVELOPMENT, "prices and availability are illustrative — why this page exists", which is the honesty device to reuse on any speculative build you show a client. Its brief is the one to read for a developer site.
 - **A configurator, and clean copy.** 103 is a modular-home concept with no wordmark, filmed off a laptop like 99, 100 and 102; its own summary line, YOUR RETREAT, and its two models, Retreat 32 and Retreat 48, are what it is filed under here. Three room pages swap materials in place: a hotspot opens a dark card, and picking a variant swaps the photograph behind it. A fourth screen builds the house in isometric (model, finish, interior, three extras, a live summary line, then a review button). Its copy reads as written English throughout, and the footer keeps the honest line for a speculative build: made to order, final specifications and pricing on request. The opening overlay (client wants a non-basic site, the builder says less) is the creator's joke caption, not part of the page.
 - **A dashboard, not a site.** 105 is an ad for a React dashboard template (CODEXR UI): a delivery-ops command centre with a live isometric city map, cut as a 9:16 promo with captions and a synthetic voice-over, no browser chrome and no URL. Its brief is the one to read for dashboard or admin UI motion.
+- **A demo for a company that is not there.** 106 is a kitchen-renovation site for Alder Kitchens, a Perth business that does not exist: filmed off a laptop like 99-103, it reuses the same invented phone number as the rest of the set, and its site-visit form says so itself (Demo only. No details are sent or saved.). A second screen behind the laptop shows the same template built for a garden-design company in green, which is the useful part: one template, two verticals. The clip is the designer's own promo (send me a DM), so the walk is complete: hero, services, a project carousel, a 3D layout studio, a five-step qualifier and three suburb drawers. Its brief is the one to read for trust-led local-service sites.
 - **Illegible text.** AI-generated body copy is often garbled. Where the frames could not be read, the brief marks the text as unreadable instead of inventing words (e.g. 66, 70).
 - **An app, not a page.** 104 is a promo for a dashboard template sold as source code (codexrui.com), by the same Code XR as 96: a warehouse console with a 3D digital-twin map, a forklifts screen and a team screen. There is no URL to visit, so treat it as a UI reference like 96, not a page to rebuild. Its motion is the data (camera orbit, moving vehicles, bars drawing in, ticking numbers), not a hero animation.
 - **Downloads.** All 29 reels in the 61-89 range downloaded and converted (H.264 + AAC, 720 px wide, faststart) so they play in a browser and in WhatsApp. None of the links failed.
