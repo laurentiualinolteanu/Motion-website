@@ -1,6 +1,6 @@
 # motion-websites
 
-108 animated-site reels (WhatsApp, 17 Oct - 22 Dec 2026), each turned into a numbered pair of files: a **brief PDF** and the **video** of the reel. The briefs are written so Claude Code can rebuild the motion without watching the video.
+109 animated-site reels (WhatsApp, 17 Oct - 22 Dec 2026), each turned into a numbered pair of files: a **brief PDF** and the **video** of the reel. The briefs are written so Claude Code can rebuild the motion without watching the video.
 
 ## The skill (installs once)
 
@@ -161,10 +161,11 @@ To work on several at once, point Claude Code at the whole folder:
 | 106 | ALDER KITCHENS (Perth kitchen-renovation demo, trust-led local-service site) | `106. Brief Alder Kitchens.pdf` + `106. Video Alder Kitchens.mp4` | [reel](https://www.facebook.com/share/r/193fTaD2aa/) |
 | 107 | STOWBAY V2 (warehouse ops console, eight-page template promo, dock gantt) | `107. Brief Stowbay V2.pdf` + `107. Video Stowbay V2.mp4` | [reel](https://www.facebook.com/share/r/1CZ3eeuBRq/) |
 | 108 | CODE XR ADMIN (agency + real-estate admin console, four-page template promo) | `108. Brief Code XR Admin.pdf` + `108. Video Code XR Admin.mp4` | [reel](https://www.facebook.com/share/r/18kRaq6rDj/) |
+| 109 | SABLE V2 (waterfront twin-tower concept, re-cut of 61) | `109. Brief Sable V2.pdf` + `109. Video Sable V2.mp4` | [reel](https://www.facebook.com/share/r/1Fgmwh9LVE/) |
 
-Entries **61-89** were built from the reels by one pass; **1-60** are the other two ranges, filled in by the other agents in the same folder. **90** to **108** were added on their own, after the rest.
+Entries **61-89** were built from the reels by one pass; **1-60** are the other two ranges, filled in by the other agents in the same folder. **90** to **109** were added on their own, after the rest.
 
-### Appendix: live pages and related reels (not part of the 108)
+### Appendix: live pages and related reels (not part of the 109)
 
 These are not numbered entries: they are the real, live pages and the extra reels the source list collects separately. Their numbers are positions in that source list, so they are not entry numbers and do not follow on from the index above.
 
@@ -198,4 +199,5 @@ These are not numbered entries: they are the real, live pages and the extra reel
 - **An app, not a page.** 104 is a promo for a dashboard template sold as source code (codexrui.com), by the same Code XR as 96: a warehouse console with a 3D digital-twin map, a forklifts screen and a team screen. There is no URL to visit, so treat it as a UI reference like 96, not a page to rebuild. Its motion is the data (camera orbit, moving vehicles, bars drawing in, ticking numbers), not a hero animation.
 - **A template promo, and its twin.** 107 is the same STOWBAY console as 104, from the same CodeXr UI seller, re-cut as a 9:16 promo with a voice-over: it is a render rather than a screen recording (no cursor anywhere), and it advertises eight pages while showing three that 104 never showed, a dock gantt, forklifts and reports. The data does not continue from 104 (1,256 pallets against 1,263, 09:40 against 10:00, docks 1/3 against 0/3), so read 104 for the map and this one for the dock plan, the Reports page and the promo grammar.
 - **A console, not a site, and a dev build.** 108 comes from the same Code XR seller as 96, 104, 105 and 107 but is a different product: an agency and real-estate admin console called Code XR Admin, for a Ukrainian agency that lists on OLX, with an owner profile, a plan-seat line and four pages (Overview, Finance, Moderation, Announcements). It is a screen recording rather than a render, with a cursor moving along the rail, and a small pill at the bottom left reads localhost:5173/#/finance: a local Vite dev server with hash routes, so there is no URL to visit. Read it for admin-UI motion: route changes as a pale wash rather than a slide, numbers that count up and then keep nudging, and a KPI grid where every figure carries a comparison line.
+- **A re-cut, and a design lab.** 109 is the same Sable page as 61, recorded again by a different account: the same hero line, the same two headings, the same four stats (60 storeys each turned 1.5 degrees, 3 sky bridges, 312 residences, 140 m pool), the same closing panel. Read 61 for the page framed over the shoulder; read 109 for the build-up hero video (excavators in sand to the finished towers in one move), the "Say Less" caption pairing and the copy verified against the live page, avivashishta.com/lab/sable. That page is Avi Vashishta's design lab, not a development: there is no building called Sable, and the form says so on submit ("This is a lab, so nothing was sent").
 - **Downloads.** All 29 reels in the 61-89 range downloaded and converted (H.264 + AAC, 720 px wide, faststart) so they play in a browser and in WhatsApp. None of the links failed.
