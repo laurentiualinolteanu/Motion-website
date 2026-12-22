@@ -1,6 +1,6 @@
 # motion-websites
 
-106 animated-site reels (WhatsApp, 17 Oct - 21 Dec 2026), each turned into a numbered pair of files: a **brief PDF** and the **video** of the reel. The briefs are written so Claude Code can rebuild the motion without watching the video.
+107 animated-site reels (WhatsApp, 17 Oct - 22 Dec 2026), each turned into a numbered pair of files: a **brief PDF** and the **video** of the reel. The briefs are written so Claude Code can rebuild the motion without watching the video.
 
 ## The skill (installs once)
 
@@ -159,10 +159,11 @@ To work on several at once, point Claude Code at the whole folder:
 | 104 | STOWBAY (warehouse ops console, 3D digital twin) | `104. Brief Stowbay Dashboard.pdf` + `104. Video Stowbay Dashboard.mp4` | [reel](https://www.facebook.com/share/r/1CPBevMgz4/) |
 | 105 | CODEXR UI (delivery-ops dashboard concept) | `105. Brief CODEXR UI.pdf` + `105. Video CODEXR UI.mp4` | [reel](https://www.facebook.com/share/r/1PM1hY7ues/) |
 | 106 | ALDER KITCHENS (Perth kitchen-renovation demo, trust-led local-service site) | `106. Brief Alder Kitchens.pdf` + `106. Video Alder Kitchens.mp4` | [reel](https://www.facebook.com/share/r/193fTaD2aa/) |
+| 107 | STOWBAY V2 (warehouse ops console, eight-page template promo, dock gantt) | `107. Brief Stowbay V2.pdf` + `107. Video Stowbay V2.mp4` | [reel](https://www.facebook.com/share/r/1CZ3eeuBRq/) |
 
-Entries **61-89** were built from the reels by one pass; **1-60** are the other two ranges, filled in by the other agents in the same folder. **90** to **106** were added on their own, after the rest.
+Entries **61-89** were built from the reels by one pass; **1-60** are the other two ranges, filled in by the other agents in the same folder. **90** to **107** were added on their own, after the rest.
 
-### Appendix: live pages and related reels (not part of the 106)
+### Appendix: live pages and related reels (not part of the 107)
 
 These are not numbered entries: they are the real, live pages and the extra reels the source list collects separately. Their numbers are positions in that source list, so they are not entry numbers and do not follow on from the index above.
 
@@ -194,4 +195,5 @@ These are not numbered entries: they are the real, live pages and the extra reel
 - **A demo for a company that is not there.** 106 is a kitchen-renovation site for Alder Kitchens, a Perth business that does not exist: filmed off a laptop like 99-103, it reuses the same invented phone number as the rest of the set, and its site-visit form says so itself (Demo only. No details are sent or saved.). A second screen behind the laptop shows the same template built for a garden-design company in green, which is the useful part: one template, two verticals. The clip is the designer's own promo (send me a DM), so the walk is complete: hero, services, a project carousel, a 3D layout studio, a five-step qualifier and three suburb drawers. Its brief is the one to read for trust-led local-service sites.
 - **Illegible text.** AI-generated body copy is often garbled. Where the frames could not be read, the brief marks the text as unreadable instead of inventing words (e.g. 66, 70).
 - **An app, not a page.** 104 is a promo for a dashboard template sold as source code (codexrui.com), by the same Code XR as 96: a warehouse console with a 3D digital-twin map, a forklifts screen and a team screen. There is no URL to visit, so treat it as a UI reference like 96, not a page to rebuild. Its motion is the data (camera orbit, moving vehicles, bars drawing in, ticking numbers), not a hero animation.
+- **A template promo, and its twin.** 107 is the same STOWBAY console as 104, from the same CodeXr UI seller, re-cut as a 9:16 promo with a voice-over: it is a render rather than a screen recording (no cursor anywhere), and it advertises eight pages while showing three that 104 never showed, a dock gantt, forklifts and reports. The data does not continue from 104 (1,256 pallets against 1,263, 09:40 against 10:00, docks 1/3 against 0/3), so read 104 for the map and this one for the dock plan, the Reports page and the promo grammar.
 - **Downloads.** All 29 reels in the 61-89 range downloaded and converted (H.264 + AAC, 720 px wide, faststart) so they play in a browser and in WhatsApp. None of the links failed.
