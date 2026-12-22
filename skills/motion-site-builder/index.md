@@ -1,8 +1,8 @@
 # Entry index
 
-All 106 numbered entries from the library, with the vertical and the source reel (entries 1-90 plus 91 to 106; #48 has no brief or video). Use it to pick the two or three references a new brief needs (see `SKILL.md`, step 1), then read those brief PDFs and nothing else.
+All 107 numbered entries from the library, with the vertical and the source reel (entries 1-90 plus 91 to 107; #48 has no brief or video). Use it to pick the two or three references a new brief needs (see `SKILL.md`, step 1), then read those brief PDFs and nothing else.
 
-Brief format differs by range: 1-30 are one-column packs (what the clip shows, on-screen text, a paste-ready brief); 31-60 are two-column packs with STACK, VISUAL LANGUAGE, STRUCTURE AND SCROLL, MOTION, CONTENT and DELIVERABLE; 61-106 add explicit motion timings and constraints in the brief. All three read the same way for building: structure first, then motion, then copy.
+Brief format differs by range: 1-30 are one-column packs (what the clip shows, on-screen text, a paste-ready brief); 31-60 are two-column packs with STACK, VISUAL LANGUAGE, STRUCTURE AND SCROLL, MOTION, CONTENT and DELIVERABLE; 61-107 add explicit motion timings and constraints in the brief. All three read the same way for building: structure first, then motion, then copy.
 
 | # | Brand / concept | Vertical | Reel |
 |---|---|---|---|
@@ -113,6 +113,7 @@ Brief format differs by range: 1-30 are one-column packs (what the clip shows, o
 | 104 | STOWBAY (warehouse ops dashboard) | App UI, 3D digital-twin warehouse console | [reel](https://www.facebook.com/share/r/1CPBevMgz4/) |
 | 105 | CODEXR UI (delivery-ops dashboard) | Product UI, live 3D map, React template promo | [reel](https://www.facebook.com/share/r/1PM1hY7ues/) |
 | 106 | ALDER KITCHENS (kitchen renovations, Perth) | Local-service site, trust-led: project carousel, 3D layout studio, five-step qualifier, suburb drawers | [reel](https://www.facebook.com/share/r/193fTaD2aa/) |
+| 107 | STOWBAY V2 (warehouse ops, eight pages) | Product UI template promo: 9:16 render with a voice-over, dock gantt, forklifts, reports | [reel](https://www.facebook.com/share/r/1CZ3eeuBRq/) |
 
 ## Gaps
 
