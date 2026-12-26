@@ -117,6 +117,7 @@ Brief format differs by range: 1-30 are one-column packs (what the clip shows, o
 | 108 | CODE XR ADMIN (agency + real-estate admin console) | App UI template promo: four pages (overview, finance, moderation, announcements), local dev build, no public URL | [reel](https://www.facebook.com/share/r/18kRaq6rDj/) |
 | 109 | SABLE V2 (waterfront twin towers, Dubai) | Real-estate concept site: build-up hero video from sand to finished towers, statement, full-bleed facade, interior, four-stat row, navy register panel; a re-cut of 61 | [reel](https://www.facebook.com/share/r/1Fgmwh9LVE/) |
 | 110 | ART KITCHENS CABINET (kitchen renovations, Bay Area) | Local-service site with a live 3D kitchen builder: scroll-scrubbed build hero, six-step configurator with a running estimate | [reel](https://www.facebook.com/share/r/1Eba7CdwH1/) |
+| 111 | TORRES (architecture & construction studio) | Real-estate / studio concept site: pinned three-chapter hero (build, architecture, spaces) swapping render, wireframe, axonometric and floor plan; navy approach, expertise list, project meta row, four-step process, FAQ, contact | [reel](https://www.facebook.com/share/r/1Zcmsd4ise/) |
 
 ## Gaps
 
