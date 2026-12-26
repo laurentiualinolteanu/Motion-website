@@ -1,6 +1,6 @@
 # motion-websites
 
-110 animated-site reels (WhatsApp, 17 Oct - 26 Dec 2026), each turned into a numbered pair of files: a **brief PDF** and the **video** of the reel. The briefs are written so Claude Code can rebuild the motion without watching the video.
+111 animated-site reels (WhatsApp, 17 Oct - 26 Dec 2026), each turned into a numbered pair of files: a **brief PDF** and the **video** of the reel. The briefs are written so Claude Code can rebuild the motion without watching the video.
 
 ## The skill (installs once)
 
@@ -163,10 +163,11 @@ To work on several at once, point Claude Code at the whole folder:
 | 108 | CODE XR ADMIN (agency + real-estate admin console, four-page template promo) | `108. Brief Code XR Admin.pdf` + `108. Video Code XR Admin.mp4` | [reel](https://www.facebook.com/share/r/18kRaq6rDj/) |
 | 109 | SABLE V2 (waterfront twin-tower concept, re-cut of 61) | `109. Brief Sable V2.pdf` + `109. Video Sable V2.mp4` | [reel](https://www.facebook.com/share/r/1Fgmwh9LVE/) |
 | 110 | ART KITCHENS CABINET (kitchen remodel, Bay Area: scroll-scrubbed build hero + live 3D kitchen builder) | `110. Brief Art Kitchens Cabinet.pdf` + `110. Video Art Kitchens Cabinet.mp4` | [reel](https://www.facebook.com/share/r/1Eba7CdwH1/) |
+| 111 | TORRES (architecture & construction studio, waterfront twin-tower concept) | `111. Brief Torres.pdf` + `111. Video Torres.mp4` | [reel](https://www.facebook.com/share/r/1Zcmsd4ise/) |
 
-Entries **61-89** were built from the reels by one pass; **1-60** are the other two ranges, filled in by the other agents in the same folder. **90** to **110** were added on their own, after the rest.
+Entries **61-89** were built from the reels by one pass; **1-60** are the other two ranges, filled in by the other agents in the same folder. **90** to **111** were added on their own, after the rest.
 
-### Appendix: live pages and related reels (not part of the 110)
+### Appendix: live pages and related reels (not part of the 111)
 
 These are not numbered entries: they are the real, live pages and the extra reels the source list collects separately. Their numbers are positions in that source list, so they are not entry numbers and do not follow on from the index above.
 
@@ -202,4 +203,5 @@ These are not numbered entries: they are the real, live pages and the extra reel
 - **A console, not a site, and a dev build.** 108 comes from the same Code XR seller as 96, 104, 105 and 107 but is a different product: an agency and real-estate admin console called Code XR Admin, for a Ukrainian agency that lists on OLX, with an owner profile, a plan-seat line and four pages (Overview, Finance, Moderation, Announcements). It is a screen recording rather than a render, with a cursor moving along the rail, and a small pill at the bottom left reads localhost:5173/#/finance: a local Vite dev server with hash routes, so there is no URL to visit. Read it for admin-UI motion: route changes as a pale wash rather than a slide, numbers that count up and then keep nudging, and a KPI grid where every figure carries a comparison line.
 - **A re-cut, and a design lab.** 109 is the same Sable page as 61, recorded again by a different account: the same hero line, the same two headings, the same four stats (60 storeys each turned 1.5 degrees, 3 sky bridges, 312 residences, 140 m pool), the same closing panel. Read 61 for the page framed over the shoulder; read 109 for the build-up hero video (excavators in sand to the finished towers in one move), the "Say Less" caption pairing and the copy verified against the live page, avivashishta.com/lab/sable. That page is Avi Vashishta's design lab, not a development: there is no building called Sable, and the form says so on submit ("This is a lab, so nothing was sent").
 - **Same vertical as 106, a different argument.** 110 is a kitchen-renovation site for Art Kitchens Cabinet, a Bay Area design-build firm that does not exist: filmed off a laptop like 99-103 and 106, with the creator's own caption on the clip ("Client paid $450"). Its hero is a 241-frame WebP sequence scrubbed by scroll, so the kitchen builds itself from a bare shell to finished cabinetry, and the second screen is a live 3D kitchen builder with six steps and a running estimate that re-prices on every click. Read 106 for the trust-led local-service page; read this one for the configurator that quotes a price while you choose.
+- **A chapter strip, and no URL.** 111 is an architecture-and-construction studio site called Torres, filmed off a monitor in a dark room rather than a laptop, with Chrome's Spanish automation infobar sitting over the page for the whole clip. The hero never leaves the viewport: it swaps copy and image through three chapters (the build, the architecture, the spaces) with a fixed rail tracking them, and the same two towers appear as render, then wireframe, then axonometric, then floor plan. After that the page turns navy and becomes a document (approach, expertise, project with a four-column meta row, four-step process, FAQ, contact). No address bar and no live page found, so the copy is the clip's own and the smallest labels are marked approximate in the brief.
 - **Downloads.** All 29 reels in the 61-89 range downloaded and converted (H.264 + AAC, 720 px wide, faststart) so they play in a browser and in WhatsApp. None of the links failed.
