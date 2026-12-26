@@ -1,8 +1,8 @@
 # Entry index
 
-All 109 numbered entries from the library, with the vertical and the source reel (entries 1-90 plus 91 to 109; #48 has no brief or video). Use it to pick the two or three references a new brief needs (see `SKILL.md`, step 1), then read those brief PDFs and nothing else.
+All 110 numbered entries from the library, with the vertical and the source reel (entries 1-90 plus 91 to 110; #48 has no brief or video). Use it to pick the two or three references a new brief needs (see `SKILL.md`, step 1), then read those brief PDFs and nothing else.
 
-Brief format differs by range: 1-30 are one-column packs (what the clip shows, on-screen text, a paste-ready brief); 31-60 are two-column packs with STACK, VISUAL LANGUAGE, STRUCTURE AND SCROLL, MOTION, CONTENT and DELIVERABLE; 61-109 add explicit motion timings and constraints in the brief. All three read the same way for building: structure first, then motion, then copy.
+Brief format differs by range: 1-30 are one-column packs (what the clip shows, on-screen text, a paste-ready brief); 31-60 are two-column packs with STACK, VISUAL LANGUAGE, STRUCTURE AND SCROLL, MOTION, CONTENT and DELIVERABLE; 61-110 add explicit motion timings and constraints in the brief. All three read the same way for building: structure first, then motion, then copy.
 
 | # | Brand / concept | Vertical | Reel |
 |---|---|---|---|
@@ -116,6 +116,7 @@ Brief format differs by range: 1-30 are one-column packs (what the clip shows, o
 | 107 | STOWBAY V2 (warehouse ops, eight pages) | Product UI template promo: 9:16 render with a voice-over, dock gantt, forklifts, reports | [reel](https://www.facebook.com/share/r/1CZ3eeuBRq/) |
 | 108 | CODE XR ADMIN (agency + real-estate admin console) | App UI template promo: four pages (overview, finance, moderation, announcements), local dev build, no public URL | [reel](https://www.facebook.com/share/r/18kRaq6rDj/) |
 | 109 | SABLE V2 (waterfront twin towers, Dubai) | Real-estate concept site: build-up hero video from sand to finished towers, statement, full-bleed facade, interior, four-stat row, navy register panel; a re-cut of 61 | [reel](https://www.facebook.com/share/r/1Fgmwh9LVE/) |
+| 110 | ART KITCHENS CABINET (kitchen renovations, Bay Area) | Local-service site with a live 3D kitchen builder: scroll-scrubbed build hero, six-step configurator with a running estimate | [reel](https://www.facebook.com/share/r/1Eba7CdwH1/) |
 
 ## Gaps
 
