@@ -1,6 +1,6 @@
 # Entry index
 
-All 113 numbered entries from the library, with the vertical and the source reel (entries 1-90 plus 91 to 113; #48 has no brief or video). Use it to pick the two or three references a new brief needs (see `SKILL.md`, step 1), then read those brief PDFs and nothing else.
+All 114 numbered entries from the library, with the vertical and the source reel (entries 1-90 plus 91 to 114; #48 has no brief or video). Use it to pick the two or three references a new brief needs (see `SKILL.md`, step 1), then read those brief PDFs and nothing else.
 
 Brief format differs by range: 1-30 are one-column packs (what the clip shows, on-screen text, a paste-ready brief); 31-60 are two-column packs with STACK, VISUAL LANGUAGE, STRUCTURE AND SCROLL, MOTION, CONTENT and DELIVERABLE; 61-110 add explicit motion timings and constraints in the brief. All three read the same way for building: structure first, then motion, then copy.
 
@@ -120,6 +120,7 @@ Brief format differs by range: 1-30 are one-column packs (what the clip shows, o
 | 111 | TORRES (architecture & construction studio) | Real-estate / studio concept site: pinned three-chapter hero (build, architecture, spaces) swapping render, wireframe, axonometric and floor plan; navy approach, expertise list, project meta row, four-step process, FAQ, contact | [reel](https://www.facebook.com/share/r/1Zcmsd4ise/) |
 | 112 | SMASH THE SEAR (smash-burger concept) | Food / burger, scroll-scrubbed film hero + heat gauge | [reel](https://www.facebook.com/share/r/18sE7mXjMC/) |
 | 113 | PIONEER CORN REVOLUTIONIZED (Pioneer seed campaign, 2020) | Agribusiness campaign site: one continuous 3D film driven by scroll (plant, DNA helix, point network, pot and seedling, field, aerial test plots, single kernel), outline-then-fill headlines, three chapters (SCIENCE, REAL WORLD TESTING, RESULT) | [reel](https://www.facebook.com/share/r/1D6LuS2w97/) |
+| 114 | FULL STACK (burger site concept) | Food / burger: a 6-second AI burger video scrubbed by the scroll with HTML callouts and the wordmark split behind it; the reel's 43-cent cost argument (Nano Banana 3 photos, Veo 3.1 Lite, Claude wiring) | [reel](https://www.facebook.com/share/r/1Cg2pGbmzM/) |
 
 ## Gaps
 
