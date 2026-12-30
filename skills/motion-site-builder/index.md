@@ -1,6 +1,6 @@
 # Entry index
 
-All 119 numbered entries from the library, with the vertical and the source reel (entries 1-90 plus 91 to 119; #48 has no brief or video). Use it to pick the two or three references a new brief needs (see `SKILL.md`, step 1), then read those brief PDFs and nothing else.
+All 120 numbered entries from the library, with the vertical and the source reel (entries 1-90 plus 91 to 120; #48 has no brief or video). Use it to pick the two or three references a new brief needs (see `SKILL.md`, step 1), then read those brief PDFs and nothing else.
 
 Brief format differs by range: 1-30 are one-column packs (what the clip shows, on-screen text, a paste-ready brief); 31-60 are two-column packs with STACK, VISUAL LANGUAGE, STRUCTURE AND SCROLL, MOTION, CONTENT and DELIVERABLE; 61-110 add explicit motion timings and constraints in the brief. All three read the same way for building: structure first, then motion, then copy.
 
@@ -126,6 +126,7 @@ Brief format differs by range: 1-30 are one-column packs (what the clip shows, o
 | 117 | ARDENA (property-investor dashboard, Code & Chill template) | App / dashboard: five-screen smoked-glass React app with one GSAP card arrival (26 px rise, 0.985 scale, 0.8 s expo.out, 60 ms stagger) reused on every page, count-up figures, a tab pill slide, and the motion code printed in frame | [reel](https://www.facebook.com/share/r/1F661QGpdw/) |
 | 118 | DRIZZL (dessert brand concept) | Dessert / flavour carousel: six flavours, each on its own colour ground with the flavour word at 80vw behind the floating product and cutouts drifting at different depths, a full-screen chocolate pour between screens, a counter with six dots and two arrows; then statement screens, a menu laid on a curve and a chocolate ribbon marquee | [reel](https://www.facebook.com/share/r/1AF7gDRpot/) |
 | 119 | Aloknight (AI front desk for home services) | Product UI: seven-screen ops dashboard walked by the sidebar, fill-in motion, light/dark flip | [reel](https://www.facebook.com/share/r/1CipAEnAeT/) |
+| 120 | FOUNDRA (back-office dashboard, Code & Chill template) | App / dashboard: three-screen React back office whose dark-to-light flip is a circular reveal from the header toggle, a figure strip that pages, count-up figures, a tasks page that turns from a list into a board, and a company page still arriving at the cut | [reel](https://www.facebook.com/share/r/1Jc3bpC2r4/) |
 
 ## Gaps
 
