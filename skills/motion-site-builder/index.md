@@ -1,6 +1,6 @@
 # Entry index
 
-All 117 numbered entries from the library, with the vertical and the source reel (entries 1-90 plus 91 to 117; #48 has no brief or video). Use it to pick the two or three references a new brief needs (see `SKILL.md`, step 1), then read those brief PDFs and nothing else.
+All 119 numbered entries from the library, with the vertical and the source reel (entries 1-90 plus 91 to 119; #48 has no brief or video). Use it to pick the two or three references a new brief needs (see `SKILL.md`, step 1), then read those brief PDFs and nothing else.
 
 Brief format differs by range: 1-30 are one-column packs (what the clip shows, on-screen text, a paste-ready brief); 31-60 are two-column packs with STACK, VISUAL LANGUAGE, STRUCTURE AND SCROLL, MOTION, CONTENT and DELIVERABLE; 61-110 add explicit motion timings and constraints in the brief. All three read the same way for building: structure first, then motion, then copy.
 
@@ -124,6 +124,7 @@ Brief format differs by range: 1-30 are one-column packs (what the clip shows, o
 | 115 | Àmbar (skincare concept, one vitamin C serum) | Skincare: single-product page whose ground travels from blood orange to blush, macro loops inside each section, sticky pill nav, spec table, shot off a desk with a monitor and a phone in hand | [reel](https://www.facebook.com/share/r/1JRG27Kwo8/) |
 | 116 | WEB-RAND (laptop store concept) | Product store / 3D scroll: one laptop model re-framed by the scroll over six stages (lid opens, glass keyboard, exploded core, three fans, heat pipes, airflow), then a shop grid and a drag-to-rotate product dialog | [reel](https://www.facebook.com/share/r/1JmMbuWHJJ/) |
 | 117 | ARDENA (property-investor dashboard, Code & Chill template) | App / dashboard: five-screen smoked-glass React app with one GSAP card arrival (26 px rise, 0.985 scale, 0.8 s expo.out, 60 ms stagger) reused on every page, count-up figures, a tab pill slide, and the motion code printed in frame | [reel](https://www.facebook.com/share/r/1F661QGpdw/) |
+| 119 | Aloknight (AI front desk for home services) | Product UI: seven-screen ops dashboard walked by the sidebar, fill-in motion, light/dark flip | [reel](https://www.facebook.com/share/r/1CipAEnAeT/) |
 
 ## Gaps
 
