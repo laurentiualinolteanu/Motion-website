@@ -1,6 +1,6 @@
 # Entry index
 
-All 122 numbered entries from the library, with the vertical and the source reel (entries 1-90 plus 91 to 122; #48 has no brief or video). Use it to pick the two or three references a new brief needs (see `SKILL.md`, step 1), then read those brief PDFs and nothing else.
+All 123 numbered entries from the library, with the vertical and the source reel (entries 1-90 plus 91 to 123; #48 has no brief or video). Use it to pick the two or three references a new brief needs (see `SKILL.md`, step 1), then read those brief PDFs and nothing else.
 
 Brief format differs by range: 1-30 are one-column packs (what the clip shows, on-screen text, a paste-ready brief); 31-60 are two-column packs with STACK, VISUAL LANGUAGE, STRUCTURE AND SCROLL, MOTION, CONTENT and DELIVERABLE; 61-110 add explicit motion timings and constraints in the brief. All three read the same way for building: structure first, then motion, then copy.
 
@@ -129,6 +129,7 @@ Brief format differs by range: 1-30 are one-column packs (what the clip shows, o
 | 120 | FOUNDRA (back-office dashboard, Code & Chill template) | App / dashboard: three-screen React back office whose dark-to-light flip is a circular reveal from the header toggle, a figure strip that pages, count-up figures, a tasks page that turns from a list into a board, and a company page still arriving at the cut | [reel](https://www.facebook.com/share/r/1Jc3bpC2r4/) |
 | 121 | Aloknight (AI front desk for real estate) | Product UI: seven-screen dark dashboard walked by the sidebar, a lead card whose draft reply carries three green checks, a point cloud that assembles into a wireframe house inside the AI chat, a soft dissolve between pages, and a wide shot that pushes in and pulls back | [reel](https://www.facebook.com/share/r/1MZQCxdj1Z/) |
 | 122 | REGENT (luxury menswear concept) | Fashion / product 3D: one CGI polo held on a sticky stage through five scroll sections (intact, exploded into panels, re-stacked as vertical slices, macro weave, embossed crest), copy column flipping sides, ghost-stack type on every headline and every price, then a 2x2 macro detail grid, an interlude, a numbered single drop at £285 and a full-width wordmark footer | [reel](https://www.facebook.com/share/r/1JjmhAfxB5/) |
+| 123 | ACINONYX (hypercar launch page for an invented marque) | Automotive / product launch: a crimson six-act scroll where every claim arrives as a live number (a corner readout climbing to 112 km/h for the cheetah then 352 for the car, a numeral counting to 3.38, a two-row bar race whose footnote concedes the animal wins over 300 metres), then 112 build slots, 1,112 laser holes per seat, a 2x2 golden-hour and dusk gallery, a $498,000 product block with a six-row spec table and a reservation form, all shown as a laptop and a phone scrolling in step on a light graph-paper stage | [reel](https://www.facebook.com/share/r/1CqZawXcqy/) |
 
 ## Gaps
 
