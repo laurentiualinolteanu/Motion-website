@@ -1,6 +1,6 @@
 # motion-websites
 
-131 animated-site reels (WhatsApp, 17 Oct 2026 - 2 Jan 2027), each turned into a numbered pair of files: a **brief PDF** and the **video** of the reel. The briefs are written so Claude Code can rebuild the motion without watching the video.
+132 animated-site reels (WhatsApp, 17 Oct 2026 - 2 Jan 2027), each turned into a numbered pair of files: a **brief PDF** and the **video** of the reel. The briefs are written so Claude Code can rebuild the motion without watching the video.
 
 ## The skill (installs once)
 
@@ -201,6 +201,7 @@ These are not numbered entries: they are the real, live pages and the extra reel
 | 96 | https://www.facebook.com/share/r/18rHi4F9GL/ |
 | 97 | https://www.facebook.com/share/r/1AFfzKdg1P/ |
 | 130 | DATE PICKERS (a component pack, not a page: ten date-picker states for one phone-shaped card, each claimed to be one prompt, walked one at a time on cream dotted paper while a numbered list turns red beside it, from a month grid that previews the hovered day and needs a second click to save, a drag range that counts nights, a frosted glass wheel that scrolls whole dates, a week strip with six time slots, a paper calendar page that peels off to the next day, a neon terminal that types the date and locks it, fares printed under every day, a moon dial, one typed sentence parsed into a day and a time, and a nearly full month that offers the next free day, with a mono label and ONE PROMPT · HTML + CSS on every card) | `130. Brief Date Pickers.pdf` + `130. Video Date Pickers.mp4` | [reel](https://www.facebook.com/share/r/1AUzRWu22X/) |
+| 132 | PALETTE TRIO (a template demo, no client behind it: three invented sites made only to show what a third colour does) | Design / colour demo: one fixed poster on a washed ground (big numeral, vertical site name, a column of colour chips, a landscape site mockup) cycling three cards of about five seconds each, every card naming a two-colour palette, fading the site in, then landing a third colour that repaints only what is already in the photograph plus a wash in the ground, while a caption under the mockup says what changed (01 Second Serve tennis club #092742 + #FEFFFA + accent #D4F800, 02 Firstline ski school #FEFFFA + #404147 + accent #054861, 03 Lastlap track cycling #041838 + #2C92E5 + accent #ED1F9E); a talking-head VO runs over the whole thing and an end card asks for a PROMPT comment that sends the smartduke.studio template link | `132. Brief Palette Trio.pdf` + `132. Video Palette Trio.mp4` | [reel](https://www.facebook.com/share/r/1J3SVBaznb/) |
 
 ## Notes and caveats
 
