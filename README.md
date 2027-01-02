@@ -1,6 +1,6 @@
 # motion-websites
 
-139 animated-site reels (WhatsApp, 17 Oct 2026 - 2 Jan 2027), each turned into a numbered pair of files: a **brief PDF** and the **video** of the reel. The briefs are written so Claude Code can rebuild the motion without watching the video.
+140 animated-site reels (WhatsApp, 17 Oct 2026 - 2 Jan 2027), each turned into a numbered pair of files: a **brief PDF** and the **video** of the reel. The briefs are written so Claude Code can rebuild the motion without watching the video.
 
 ## The skill (installs once)
 
@@ -208,6 +208,7 @@ These are not numbered entries: they are the real, live pages and the extra reel
 | 95 | https://www.facebook.com/share/r/1RCgmFFmrj/ |
 | 96 | https://www.facebook.com/share/r/18rHi4F9GL/ |
 | 97 | https://www.facebook.com/share/r/1AFfzKdg1P/ |
+| 140 | KAI VARGA (a critique, not a page build: one invented Formula 1 driver site, held up as a landscape card in a talking-head video and fixed six times in a row, each fix named after the effect it borrows: cut the eyebrow, the taglines, the redundant text and the second button and set the name at 80% of the width with the portrait in front of it; leave blue on the suit and the one button; add a liquid cursor trail that uncovers a helmet in pieces; replace the wait with five start lights and a percentage; empty the card, then lift his head, then let the type in; scroll into the helmet to 47 Points, P11 Championship and P5 Best finish) | Design / hero + motion critique: 29.9 s vertical selfie video by Charles Liu, the page in a 16:9 card across the bottom third with burned-in captions over the presenter, six moves mapped to visual hierarchy, Von Restorff, Zeigarnik, goal-gradient and peak-end, cream #EDE7DC ground, near-black ink and one royal blue #1E4FD6, ending on Comment "UNSLOP" | `140. Brief Kai Varga.pdf` + `140. Video Kai Varga.mp4` | [reel](https://www.facebook.com/share/r/1AUddAsFem/) |
 
 ## Notes and caveats
 
