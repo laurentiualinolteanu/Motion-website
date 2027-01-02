@@ -1,6 +1,6 @@
 # motion-websites
 
-137 animated-site reels (WhatsApp, 17 Oct 2026 - 2 Jan 2027), each turned into a numbered pair of files: a **brief PDF** and the **video** of the reel. The briefs are written so Claude Code can rebuild the motion without watching the video.
+139 animated-site reels (WhatsApp, 17 Oct 2026 - 2 Jan 2027), each turned into a numbered pair of files: a **brief PDF** and the **video** of the reel. The briefs are written so Claude Code can rebuild the motion without watching the video.
 
 ## The skill (installs once)
 
@@ -206,6 +206,7 @@ These are not numbered entries: they are the real, live pages and the extra reel
 | 95 | https://www.facebook.com/share/r/1RCgmFFmrj/ |
 | 96 | https://www.facebook.com/share/r/18rHi4F9GL/ |
 | 97 | https://www.facebook.com/share/r/1AFfzKdg1P/ |
+| 139 | TWO QUIET, ONE BOLD (a template demo, no client behind it: three invented sites made only to show what a third colour does, and the first entry in this family to put the accent on the CTA rather than on a garment) | Design / colour demo, shot as a selfie video: a presenter in a white room holds one landscape site mockup at chest height while three colour chips pop onto the wall beside him one at a time, and three invented verticals of about five seconds each hold in two colours before one accent lands on the primary button and on the light in the photograph (01 Mirelle perfume #FAC7E1 + #A5467C + accent #004AFD on the "Shop the scent" pill, 02 Afterglow festival #6D0317 + #E52150 + accent #F4EB06 on the beam, the "Get tickets" pill and the "SELLING FAST" pill, 03 Nightdesk focus timer #121111 + #F9F9F9 + accent #D485FC on the lamp glow, the CTA, the checkbox and the progress bar), with burned-in one-to-three-word captions and an end card titled "Two quiet, one bold" that states the proportion as 60 · 30 · 10 | `139. Brief Two Quiet One Bold.pdf` + `139. Video Two Quiet One Bold.mp4` | [reel](https://www.facebook.com/share/r/1WWXdL2NP6/) |
 
 ## Notes and caveats
 
