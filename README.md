@@ -205,6 +205,7 @@ These are not numbered entries: they are the real, live pages and the extra reel
 | 95 | https://www.facebook.com/share/r/1RCgmFFmrj/ |
 | 96 | https://www.facebook.com/share/r/18rHi4F9GL/ |
 | 97 | https://www.facebook.com/share/r/1AFfzKdg1P/ |
+| 135 | BORDERS (a UI audit, not a page build: one invented settings panel — Corvel, an account block, three notification toggles and a three-column billing table — put through eight line rules in order, a 24 px gap instead of a divider, a zinc-900 surface instead of a box, one edge per level, hairlines at 6 to 8% white, row dividers inset to the text, horizontal-only tables, borders kept for hover and focus, and the one exception, an input edge at 3:1 — on a near-black ground with one white headline per rule, the wrong state marked with a red chip and the fix named in teal, a 0/7 to 7/7 counter with seven dashes under the panel, and a last fifteen seconds that types /ux-audit in a terminal and prices a $79 Claude Code plugin) | `135. Brief Borders.pdf` + `135. Video Borders.mp4` | [reel](https://www.facebook.com/share/r/1HRMSv2xKb/) |
 
 ## Notes and caveats
 
