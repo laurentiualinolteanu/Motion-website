@@ -1,6 +1,6 @@
 # motion-websites
 
-129 animated-site reels (WhatsApp, 17 Oct 2026 - 1 Jan 2027), each turned into a numbered pair of files: a **brief PDF** and the **video** of the reel. The briefs are written so Claude Code can rebuild the motion without watching the video.
+131 animated-site reels (WhatsApp, 17 Oct 2026 - 1 Jan 2027), each turned into a numbered pair of files: a **brief PDF** and the **video** of the reel. The briefs are written so Claude Code can rebuild the motion without watching the video.
 
 ## The skill (installs once)
 
