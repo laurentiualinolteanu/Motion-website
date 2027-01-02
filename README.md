@@ -1,6 +1,6 @@
 # motion-websites
 
-128 animated-site reels (WhatsApp, 17 Oct 2026 - 1 Jan 2027), each turned into a numbered pair of files: a **brief PDF** and the **video** of the reel. The briefs are written so Claude Code can rebuild the motion without watching the video.
+129 animated-site reels (WhatsApp, 17 Oct 2026 - 1 Jan 2027), each turned into a numbered pair of files: a **brief PDF** and the **video** of the reel. The briefs are written so Claude Code can rebuild the motion without watching the video.
 
 ## The skill (installs once)
 
@@ -198,6 +198,7 @@ These are not numbered entries: they are the real, live pages and the extra reel
 | 95 | https://www.facebook.com/share/r/1RCgmFFmrj/ |
 | 96 | https://www.facebook.com/share/r/18rHi4F9GL/ |
 | 97 | https://www.facebook.com/share/r/1AFfzKdg1P/ |
+| 129 | SEDIUL TĂU AI (a live sales page, not a concept: Filip Gabriel's page for his Sisteme AI community, rebuilt by Claude on the owner's own verdict that it was a 7 out of 10, with three constraints — keep the texts, the links and the price — where the before version stopped the page scrolling when the pointer touched the 3D building and the after version moves that building into the first screen and turns each of its ten floors into a door: Acoperiș Creierul, Etajul 7 Editare video, Etajul 6 Content, Etajul 5 Marketing, Etajul 4 Sisteme AI, Etajul 3 Resurse AI, Etajul 2 Research, Etajul 1 Bani, Parter Recepția, Subsol Camera serverelor, each opening as an isometric room with a keyboard row A 7 6 5 4 3 2 1 P S and a lesson list, the whole thing filmed as a before-and-after with a talking head, screen recordings of both versions and burned-in Romanian captions) | `129. Brief Sediu tau AI.pdf` + `129. Video Sediu tau AI.mp4` | [reel](https://www.facebook.com/share/r/1A2NwSTrWE/) |
 
 ## Notes and caveats
 
