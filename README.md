@@ -1,6 +1,6 @@
 # motion-websites
 
-133 animated-site reels (WhatsApp, 17 Oct 2026 - 2 Jan 2027), each turned into a numbered pair of files: a **brief PDF** and the **video** of the reel. The briefs are written so Claude Code can rebuild the motion without watching the video.
+136 animated-site reels (WhatsApp, 17 Oct 2026 - 2 Jan 2027), each turned into a numbered pair of files: a **brief PDF** and the **video** of the reel. The briefs are written so Claude Code can rebuild the motion without watching the video.
 
 ## The skill (installs once)
 
@@ -203,6 +203,7 @@ These are not numbered entries: they are the real, live pages and the extra reel
 | 95 | https://www.facebook.com/share/r/1RCgmFFmrj/ |
 | 96 | https://www.facebook.com/share/r/18rHi4F9GL/ |
 | 97 | https://www.facebook.com/share/r/1AFfzKdg1P/ |
+| 136 | THIRD COLOUR (a template-shop promo, no client behind it: three invented sites made only to show what a third colour does to a finished page) | Design / colour demo: one fixed stage (label, big numeral, site name, three palette dots, a landscape site mockup, a caption line) with a column of colour chips at the top right, cycling three cards of five to nine seconds, each showing a complete two-colour site, then landing a third chip that repaints only what is already on the page plus a wash in the ground: 01 Grinder coffee roaster #FDE152 + #2B1A12 + accent #2340FF, 02 Night Shift club night #0A0910 + #C9B6FF + accent #FF5B1F, 03 Atrium interiors studio #F5EFE3 + #222222 + accent #2346FF; a female VO runs over a music bed and a caption under the mockup says what changed, ending on Comment PROMPT for the premium templates link | `136. Brief Third Colour.pdf` + `136. Video Third Colour.mp4` | [reel](https://www.facebook.com/share/r/1FqaQM76Sh/) |
 
 ## Notes and caveats
 
